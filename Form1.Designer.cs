@@ -37,7 +37,7 @@
             lstAddressSuggestions = new ListBox();
             pictureBox1 = new PictureBox();
             txtCity = new TextBox();
-            groupBox3 = new GroupBox();
+            groupBoxPendingClose = new GroupBox();
             btnClose = new Button();
             btnRecPayment = new Button();
             txtBalance = new TextBox();
@@ -51,10 +51,10 @@
             txtAddCharge = new TextBox();
             AdditionalCharge = new Label();
             comboPayMethod = new ComboBox();
-            textBox6 = new TextBox();
+            textBoxPaymentBilling = new TextBox();
             lblPaymentMethod = new Label();
             lblPaymentBilling = new Label();
-            groupBox2 = new GroupBox();
+            groupBoxCancelled = new GroupBox();
             txtReasonCancel = new TextBox();
             comboWho = new ComboBox();
             lblWhy = new Label();
@@ -69,7 +69,7 @@
             radioButtonWhite = new RadioButton();
             btnSaveJob = new Button();
             dateTimeJobCreated = new DateTimePicker();
-            groupBox1 = new GroupBox();
+            groupBoxAppointmen = new GroupBox();
             comboEndTIme = new ComboBox();
             comboStartTime = new ComboBox();
             btnClearAppt = new Button();
@@ -127,12 +127,68 @@
             lblJobs_JobsList_AcceptedJob = new Label();
             lblJobsFound_JobsList = new Label();
             tabJobs_Calendar = new TabPage();
+            tlpWeek = new TableLayoutPanel();
+            flowLayoutPanel6 = new FlowLayoutPanel();
+            flowLayoutPanel5 = new FlowLayoutPanel();
+            flowLayoutPanel4 = new FlowLayoutPanel();
+            flowLayoutPanel3 = new FlowLayoutPanel();
+            flowLayoutPanel2 = new FlowLayoutPanel();
+            flowLayoutPanel1 = new FlowLayoutPanel();
+            lblSat = new Label();
+            lblFri = new Label();
+            lblThu = new Label();
+            lblWed = new Label();
+            lblTue = new Label();
+            lblMon = new Label();
+            lblSun = new Label();
+            flpSun = new FlowLayoutPanel();
+            pnlCalTop = new Panel();
+            btnDay = new Button();
+            btnWeek = new Button();
+            btnMonth = new Button();
+            label1 = new Label();
+            btnTomorrow = new Button();
+            btnToday = new Button();
+            btnNext = new Button();
+            btnPrev = new Button();
+            lblDateJob = new Label();
+            lblJobsFound = new Label();
             tabMessages = new TabPage();
-            tabMessages_ControlTabs = new TabControl();
-            tabMessages_Messages = new TabPage();
+            flowLayoutPanel7 = new FlowLayoutPanel();
+            lblMsgDate = new Label();
             tabSearch = new TabPage();
-            tabSearch_ControlTabs = new TabControl();
-            tabSearch_Search = new TabPage();
+            btnSearch_Search = new Button();
+            groupBoxJobAndCostumer = new GroupBox();
+            txtBoxSearch_PostalZip = new TextBox();
+            comboBoxSearch_Show = new ComboBox();
+            comboBoxSearch_Status = new ComboBox();
+            txtBoxSearch_Item = new TextBox();
+            txtBoxSearch_Email = new TextBox();
+            txtBoxSearch_City = new TextBox();
+            txtBoxSearch_Address = new TextBox();
+            txtBoxSearch_Name = new TextBox();
+            lblShow = new Label();
+            lblSearch_Status = new Label();
+            lblTech = new Label();
+            lblItem = new Label();
+            lblSearch_PostalZip = new Label();
+            lblSearch_Email = new Label();
+            lblSearch_City = new Label();
+            lblSearch_Addresss = new Label();
+            lblName = new Label();
+            txtBoxCompanyName = new TextBox();
+            lblComapnyName = new Label();
+            txtBoxPhone = new TextBox();
+            lblPhone = new Label();
+            txtBoxJobID = new TextBox();
+            comboBoxSearch_Tech = new ComboBox();
+            lblJobID = new Label();
+            groupBoxDateRange = new GroupBox();
+            txtBoxToDateRange = new TextBox();
+            txtBoxFromDateRange = new TextBox();
+            comboBoxJobDate = new ComboBox();
+            label3 = new Label();
+            label4 = new Label();
             tabReports = new TabPage();
             tabReports_ControlTabs = new TabControl();
             tabReoprts_Payments = new TabPage();
@@ -149,40 +205,14 @@
             pnlUser = new Panel();
             btnLogout = new Button();
             lblUserName = new Label();
-            pnlCalTop = new Panel();
-            lblDateJob = new Label();
-            lblJobsFound = new Label();
-            btnPrev = new Button();
-            btnNext = new Button();
-            btnToday = new Button();
-            btnTomorrow = new Button();
-            label1 = new Label();
-            btnMonth = new Button();
-            btnWeek = new Button();
-            btnDay = new Button();
-            tlpWeek = new TableLayoutPanel();
-            lblSun = new Label();
-            lblMon = new Label();
-            lblTue = new Label();
-            lblWed = new Label();
-            lblThu = new Label();
-            lblFri = new Label();
-            lblSat = new Label();
-            flpSun = new FlowLayoutPanel();
-            flowLayoutPanel1 = new FlowLayoutPanel();
-            flowLayoutPanel2 = new FlowLayoutPanel();
-            flowLayoutPanel3 = new FlowLayoutPanel();
-            flowLayoutPanel4 = new FlowLayoutPanel();
-            flowLayoutPanel5 = new FlowLayoutPanel();
-            flowLayoutPanel6 = new FlowLayoutPanel();
             tabMain.SuspendLayout();
             tabAddJob.SuspendLayout();
             tabAddJob_ControlTabs.SuspendLayout();
             tabAddJob_Job.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            groupBox3.SuspendLayout();
-            groupBox2.SuspendLayout();
-            groupBox1.SuspendLayout();
+            groupBoxPendingClose.SuspendLayout();
+            groupBoxCancelled.SuspendLayout();
+            groupBoxAppointmen.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)webViewMap).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picWebView).BeginInit();
             tabJobs.SuspendLayout();
@@ -191,17 +221,18 @@
             ((System.ComponentModel.ISupportInitialize)dgvJobs).BeginInit();
             panel1.SuspendLayout();
             tabJobs_Calendar.SuspendLayout();
+            tlpWeek.SuspendLayout();
+            pnlCalTop.SuspendLayout();
             tabMessages.SuspendLayout();
-            tabMessages_ControlTabs.SuspendLayout();
+            flowLayoutPanel7.SuspendLayout();
             tabSearch.SuspendLayout();
-            tabSearch_ControlTabs.SuspendLayout();
+            groupBoxJobAndCostumer.SuspendLayout();
+            groupBoxDateRange.SuspendLayout();
             tabReports.SuspendLayout();
             tabReports_ControlTabs.SuspendLayout();
             tabSettings.SuspendLayout();
             tabSettings_ControlTabs.SuspendLayout();
             pnlUser.SuspendLayout();
-            pnlCalTop.SuspendLayout();
-            tlpWeek.SuspendLayout();
             SuspendLayout();
             // 
             // tabMain
@@ -248,8 +279,8 @@
             tabAddJob_Job.Controls.Add(lstAddressSuggestions);
             tabAddJob_Job.Controls.Add(pictureBox1);
             tabAddJob_Job.Controls.Add(txtCity);
-            tabAddJob_Job.Controls.Add(groupBox3);
-            tabAddJob_Job.Controls.Add(groupBox2);
+            tabAddJob_Job.Controls.Add(groupBoxPendingClose);
+            tabAddJob_Job.Controls.Add(groupBoxCancelled);
             tabAddJob_Job.Controls.Add(radioButtonSkyeblue);
             tabAddJob_Job.Controls.Add(radioButtonOrange);
             tabAddJob_Job.Controls.Add(radioButtonPurple);
@@ -260,7 +291,7 @@
             tabAddJob_Job.Controls.Add(radioButtonWhite);
             tabAddJob_Job.Controls.Add(btnSaveJob);
             tabAddJob_Job.Controls.Add(dateTimeJobCreated);
-            tabAddJob_Job.Controls.Add(groupBox1);
+            tabAddJob_Job.Controls.Add(groupBoxAppointmen);
             tabAddJob_Job.Controls.Add(comboJobDesc);
             tabAddJob_Job.Controls.Add(lblJobDescription);
             tabAddJob_Job.Controls.Add(chckEmail);
@@ -332,32 +363,32 @@
             txtCity.Size = new Size(179, 23);
             txtCity.TabIndex = 68;
             // 
-            // groupBox3
+            // groupBoxPendingClose
             // 
-            groupBox3.Controls.Add(btnClose);
-            groupBox3.Controls.Add(btnRecPayment);
-            groupBox3.Controls.Add(txtBalance);
-            groupBox3.Controls.Add(txtTotalPaid);
-            groupBox3.Controls.Add(lblBalance);
-            groupBox3.Controls.Add(lblTotalPaid);
-            groupBox3.Controls.Add(txtTotal);
-            groupBox3.Controls.Add(lblTotal);
-            groupBox3.Controls.Add(txtPartCost);
-            groupBox3.Controls.Add(lblPartCost);
-            groupBox3.Controls.Add(txtAddCharge);
-            groupBox3.Controls.Add(AdditionalCharge);
-            groupBox3.Controls.Add(comboPayMethod);
-            groupBox3.Controls.Add(textBox6);
-            groupBox3.Controls.Add(lblPaymentMethod);
-            groupBox3.Controls.Add(lblPaymentBilling);
-            groupBox3.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            groupBox3.ForeColor = Color.Red;
-            groupBox3.Location = new Point(12, 623);
-            groupBox3.Name = "groupBox3";
-            groupBox3.Size = new Size(1037, 168);
-            groupBox3.TabIndex = 66;
-            groupBox3.TabStop = false;
-            groupBox3.Text = "Pending Close Info";
+            groupBoxPendingClose.Controls.Add(btnClose);
+            groupBoxPendingClose.Controls.Add(btnRecPayment);
+            groupBoxPendingClose.Controls.Add(txtBalance);
+            groupBoxPendingClose.Controls.Add(txtTotalPaid);
+            groupBoxPendingClose.Controls.Add(lblBalance);
+            groupBoxPendingClose.Controls.Add(lblTotalPaid);
+            groupBoxPendingClose.Controls.Add(txtTotal);
+            groupBoxPendingClose.Controls.Add(lblTotal);
+            groupBoxPendingClose.Controls.Add(txtPartCost);
+            groupBoxPendingClose.Controls.Add(lblPartCost);
+            groupBoxPendingClose.Controls.Add(txtAddCharge);
+            groupBoxPendingClose.Controls.Add(AdditionalCharge);
+            groupBoxPendingClose.Controls.Add(comboPayMethod);
+            groupBoxPendingClose.Controls.Add(textBoxPaymentBilling);
+            groupBoxPendingClose.Controls.Add(lblPaymentMethod);
+            groupBoxPendingClose.Controls.Add(lblPaymentBilling);
+            groupBoxPendingClose.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            groupBoxPendingClose.ForeColor = Color.Red;
+            groupBoxPendingClose.Location = new Point(12, 623);
+            groupBoxPendingClose.Name = "groupBoxPendingClose";
+            groupBoxPendingClose.Size = new Size(1037, 168);
+            groupBoxPendingClose.TabIndex = 66;
+            groupBoxPendingClose.TabStop = false;
+            groupBoxPendingClose.Text = "Pending Close Info";
             // 
             // btnClose
             // 
@@ -478,12 +509,12 @@
             comboPayMethod.Size = new Size(151, 23);
             comboPayMethod.TabIndex = 67;
             // 
-            // textBox6
+            // textBoxPaymentBilling
             // 
-            textBox6.Location = new Point(135, 22);
-            textBox6.Name = "textBox6";
-            textBox6.Size = new Size(189, 23);
-            textBox6.TabIndex = 67;
+            textBoxPaymentBilling.Location = new Point(135, 22);
+            textBoxPaymentBilling.Name = "textBoxPaymentBilling";
+            textBoxPaymentBilling.Size = new Size(189, 23);
+            textBoxPaymentBilling.TabIndex = 67;
             // 
             // lblPaymentMethod
             // 
@@ -507,20 +538,21 @@
             lblPaymentBilling.TabIndex = 53;
             lblPaymentBilling.Text = "Payment Billing:";
             // 
-            // groupBox2
+            // groupBoxCancelled
             // 
-            groupBox2.Controls.Add(txtReasonCancel);
-            groupBox2.Controls.Add(comboWho);
-            groupBox2.Controls.Add(lblWhy);
-            groupBox2.Controls.Add(lblWho);
-            groupBox2.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            groupBox2.ForeColor = SystemColors.MenuHighlight;
-            groupBox2.Location = new Point(17, 558);
-            groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(1037, 59);
-            groupBox2.TabIndex = 65;
-            groupBox2.TabStop = false;
-            groupBox2.Text = "Cancelled";
+            groupBoxCancelled.Controls.Add(txtReasonCancel);
+            groupBoxCancelled.Controls.Add(comboWho);
+            groupBoxCancelled.Controls.Add(lblWhy);
+            groupBoxCancelled.Controls.Add(lblWho);
+            groupBoxCancelled.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            groupBoxCancelled.ForeColor = SystemColors.MenuHighlight;
+            groupBoxCancelled.Location = new Point(17, 558);
+            groupBoxCancelled.Name = "groupBoxCancelled";
+            groupBoxCancelled.Size = new Size(1037, 59);
+            groupBoxCancelled.TabIndex = 65;
+            groupBoxCancelled.TabStop = false;
+            groupBoxCancelled.Text = "Cancelled";
+            groupBoxCancelled.Enter += groupBox2_Enter;
             // 
             // txtReasonCancel
             // 
@@ -691,23 +723,23 @@
             dateTimeJobCreated.Size = new Size(122, 23);
             dateTimeJobCreated.TabIndex = 1;
             // 
-            // groupBox1
+            // groupBoxAppointmen
             // 
-            groupBox1.Controls.Add(comboEndTIme);
-            groupBox1.Controls.Add(comboStartTime);
-            groupBox1.Controls.Add(btnClearAppt);
-            groupBox1.Controls.Add(lblAndDate);
-            groupBox1.Controls.Add(lblBetweenDate);
-            groupBox1.Controls.Add(lblAppointmentDate);
-            groupBox1.Controls.Add(dateTimeAppt);
-            groupBox1.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            groupBox1.ForeColor = SystemColors.MenuHighlight;
-            groupBox1.Location = new Point(17, 491);
-            groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(1037, 59);
-            groupBox1.TabIndex = 52;
-            groupBox1.TabStop = false;
-            groupBox1.Text = "Appointment";
+            groupBoxAppointmen.Controls.Add(comboEndTIme);
+            groupBoxAppointmen.Controls.Add(comboStartTime);
+            groupBoxAppointmen.Controls.Add(btnClearAppt);
+            groupBoxAppointmen.Controls.Add(lblAndDate);
+            groupBoxAppointmen.Controls.Add(lblBetweenDate);
+            groupBoxAppointmen.Controls.Add(lblAppointmentDate);
+            groupBoxAppointmen.Controls.Add(dateTimeAppt);
+            groupBoxAppointmen.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            groupBoxAppointmen.ForeColor = SystemColors.MenuHighlight;
+            groupBoxAppointmen.Location = new Point(17, 491);
+            groupBoxAppointmen.Name = "groupBoxAppointmen";
+            groupBoxAppointmen.Size = new Size(1037, 59);
+            groupBoxAppointmen.TabIndex = 52;
+            groupBoxAppointmen.TabStop = false;
+            groupBoxAppointmen.Text = "Appointment";
             // 
             // comboEndTIme
             // 
@@ -1242,20 +1274,24 @@
             // lblJobs_JobsList_AcceptedJob
             // 
             lblJobs_JobsList_AcceptedJob.AutoSize = true;
-            lblJobs_JobsList_AcceptedJob.Location = new Point(523, 72);
+            lblJobs_JobsList_AcceptedJob.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblJobs_JobsList_AcceptedJob.Location = new Point(505, 56);
             lblJobs_JobsList_AcceptedJob.Name = "lblJobs_JobsList_AcceptedJob";
-            lblJobs_JobsList_AcceptedJob.Size = new Size(80, 15);
+            lblJobs_JobsList_AcceptedJob.Size = new Size(135, 25);
             lblJobs_JobsList_AcceptedJob.TabIndex = 1;
             lblJobs_JobsList_AcceptedJob.Text = "Accepted (21)";
+            lblJobs_JobsList_AcceptedJob.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lblJobsFound_JobsList
             // 
             lblJobsFound_JobsList.AutoSize = true;
+            lblJobsFound_JobsList.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblJobsFound_JobsList.Location = new Point(523, 41);
             lblJobsFound_JobsList.Name = "lblJobsFound_JobsList";
-            lblJobsFound_JobsList.Size = new Size(96, 15);
+            lblJobsFound_JobsList.Size = new Size(100, 15);
             lblJobsFound_JobsList.TabIndex = 0;
             lblJobsFound_JobsList.Text = "106 job(s) found.";
+            lblJobsFound_JobsList.TextAlign = ContentAlignment.TopCenter;
             // 
             // tabJobs_Calendar
             // 
@@ -1269,67 +1305,733 @@
             tabJobs_Calendar.Text = "Calendar";
             tabJobs_Calendar.UseVisualStyleBackColor = true;
             // 
+            // tlpWeek
+            // 
+            tlpWeek.BackColor = Color.White;
+            tlpWeek.CellBorderStyle = TableLayoutPanelCellBorderStyle.Single;
+            tlpWeek.ColumnCount = 7;
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 20F));
+            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 20F));
+            tlpWeek.Controls.Add(flowLayoutPanel6, 6, 1);
+            tlpWeek.Controls.Add(flowLayoutPanel5, 5, 1);
+            tlpWeek.Controls.Add(flowLayoutPanel4, 4, 1);
+            tlpWeek.Controls.Add(flowLayoutPanel3, 3, 1);
+            tlpWeek.Controls.Add(flowLayoutPanel2, 2, 1);
+            tlpWeek.Controls.Add(flowLayoutPanel1, 1, 1);
+            tlpWeek.Controls.Add(lblSat, 6, 0);
+            tlpWeek.Controls.Add(lblFri, 5, 0);
+            tlpWeek.Controls.Add(lblThu, 4, 0);
+            tlpWeek.Controls.Add(lblWed, 3, 0);
+            tlpWeek.Controls.Add(lblTue, 2, 0);
+            tlpWeek.Controls.Add(lblMon, 1, 0);
+            tlpWeek.Controls.Add(lblSun, 0, 0);
+            tlpWeek.Controls.Add(flpSun, 0, 1);
+            tlpWeek.Dock = DockStyle.Fill;
+            tlpWeek.ForeColor = Color.DarkBlue;
+            tlpWeek.Location = new Point(3, 119);
+            tlpWeek.Name = "tlpWeek";
+            tlpWeek.RowCount = 2;
+            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Absolute, 32F));
+            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
+            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
+            tlpWeek.Size = new Size(1067, 718);
+            tlpWeek.TabIndex = 2;
+            // 
+            // flowLayoutPanel6
+            // 
+            flowLayoutPanel6.AutoScroll = true;
+            flowLayoutPanel6.Dock = DockStyle.Fill;
+            flowLayoutPanel6.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel6.Location = new Point(916, 37);
+            flowLayoutPanel6.Name = "flowLayoutPanel6";
+            flowLayoutPanel6.Padding = new Padding(2);
+            flowLayoutPanel6.Size = new Size(147, 677);
+            flowLayoutPanel6.TabIndex = 13;
+            flowLayoutPanel6.WrapContents = false;
+            // 
+            // flowLayoutPanel5
+            // 
+            flowLayoutPanel5.AutoScroll = true;
+            flowLayoutPanel5.Dock = DockStyle.Fill;
+            flowLayoutPanel5.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel5.Location = new Point(764, 37);
+            flowLayoutPanel5.Name = "flowLayoutPanel5";
+            flowLayoutPanel5.Padding = new Padding(2);
+            flowLayoutPanel5.Size = new Size(145, 677);
+            flowLayoutPanel5.TabIndex = 12;
+            flowLayoutPanel5.WrapContents = false;
+            // 
+            // flowLayoutPanel4
+            // 
+            flowLayoutPanel4.AutoScroll = true;
+            flowLayoutPanel4.Dock = DockStyle.Fill;
+            flowLayoutPanel4.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel4.Location = new Point(612, 37);
+            flowLayoutPanel4.Name = "flowLayoutPanel4";
+            flowLayoutPanel4.Padding = new Padding(2);
+            flowLayoutPanel4.Size = new Size(145, 677);
+            flowLayoutPanel4.TabIndex = 11;
+            flowLayoutPanel4.WrapContents = false;
+            // 
+            // flowLayoutPanel3
+            // 
+            flowLayoutPanel3.AutoScroll = true;
+            flowLayoutPanel3.Dock = DockStyle.Fill;
+            flowLayoutPanel3.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel3.Location = new Point(460, 37);
+            flowLayoutPanel3.Name = "flowLayoutPanel3";
+            flowLayoutPanel3.Padding = new Padding(2);
+            flowLayoutPanel3.Size = new Size(145, 677);
+            flowLayoutPanel3.TabIndex = 10;
+            flowLayoutPanel3.WrapContents = false;
+            // 
+            // flowLayoutPanel2
+            // 
+            flowLayoutPanel2.AutoScroll = true;
+            flowLayoutPanel2.Dock = DockStyle.Fill;
+            flowLayoutPanel2.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel2.Location = new Point(308, 37);
+            flowLayoutPanel2.Name = "flowLayoutPanel2";
+            flowLayoutPanel2.Padding = new Padding(2);
+            flowLayoutPanel2.Size = new Size(145, 677);
+            flowLayoutPanel2.TabIndex = 9;
+            flowLayoutPanel2.WrapContents = false;
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.AutoScroll = true;
+            flowLayoutPanel1.Dock = DockStyle.Fill;
+            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel1.Location = new Point(156, 37);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Padding = new Padding(2);
+            flowLayoutPanel1.Size = new Size(145, 677);
+            flowLayoutPanel1.TabIndex = 8;
+            flowLayoutPanel1.WrapContents = false;
+            // 
+            // lblSat
+            // 
+            lblSat.BackColor = Color.FromArgb(65, 105, 170);
+            lblSat.Dock = DockStyle.Fill;
+            lblSat.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblSat.ForeColor = Color.White;
+            lblSat.Location = new Point(916, 1);
+            lblSat.Name = "lblSat";
+            lblSat.Size = new Size(147, 32);
+            lblSat.TabIndex = 6;
+            lblSat.Text = "Sat 11/21";
+            lblSat.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblFri
+            // 
+            lblFri.BackColor = Color.FromArgb(65, 105, 170);
+            lblFri.Dock = DockStyle.Fill;
+            lblFri.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblFri.ForeColor = Color.White;
+            lblFri.Location = new Point(764, 1);
+            lblFri.Name = "lblFri";
+            lblFri.Size = new Size(145, 32);
+            lblFri.TabIndex = 5;
+            lblFri.Text = "Fri 11/20";
+            lblFri.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblThu
+            // 
+            lblThu.BackColor = Color.FromArgb(65, 105, 170);
+            lblThu.Dock = DockStyle.Fill;
+            lblThu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblThu.ForeColor = Color.White;
+            lblThu.Location = new Point(612, 1);
+            lblThu.Name = "lblThu";
+            lblThu.Size = new Size(145, 32);
+            lblThu.TabIndex = 4;
+            lblThu.Text = "Thu 11/19";
+            lblThu.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblWed
+            // 
+            lblWed.BackColor = Color.FromArgb(65, 105, 170);
+            lblWed.Dock = DockStyle.Fill;
+            lblWed.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblWed.ForeColor = Color.White;
+            lblWed.Location = new Point(460, 1);
+            lblWed.Name = "lblWed";
+            lblWed.Size = new Size(145, 32);
+            lblWed.TabIndex = 3;
+            lblWed.Text = "Wed 11/18";
+            lblWed.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblTue
+            // 
+            lblTue.BackColor = Color.FromArgb(65, 105, 170);
+            lblTue.Dock = DockStyle.Fill;
+            lblTue.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblTue.ForeColor = Color.White;
+            lblTue.Location = new Point(308, 1);
+            lblTue.Name = "lblTue";
+            lblTue.Size = new Size(145, 32);
+            lblTue.TabIndex = 2;
+            lblTue.Text = "Tue 11/17";
+            lblTue.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblMon
+            // 
+            lblMon.BackColor = Color.FromArgb(65, 105, 170);
+            lblMon.Dock = DockStyle.Fill;
+            lblMon.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblMon.ForeColor = Color.White;
+            lblMon.Location = new Point(156, 1);
+            lblMon.Name = "lblMon";
+            lblMon.Size = new Size(145, 32);
+            lblMon.TabIndex = 1;
+            lblMon.Text = "Mon 11/16";
+            lblMon.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblSun
+            // 
+            lblSun.BackColor = Color.FromArgb(65, 105, 170);
+            lblSun.Dock = DockStyle.Fill;
+            lblSun.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblSun.ForeColor = Color.White;
+            lblSun.Location = new Point(4, 1);
+            lblSun.Name = "lblSun";
+            lblSun.Size = new Size(145, 32);
+            lblSun.TabIndex = 0;
+            lblSun.Text = " Sun 11/15";
+            lblSun.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // flpSun
+            // 
+            flpSun.AutoScroll = true;
+            flpSun.Dock = DockStyle.Fill;
+            flpSun.FlowDirection = FlowDirection.TopDown;
+            flpSun.Location = new Point(4, 37);
+            flpSun.Name = "flpSun";
+            flpSun.Padding = new Padding(2);
+            flpSun.Size = new Size(145, 677);
+            flpSun.TabIndex = 7;
+            flpSun.WrapContents = false;
+            // 
+            // pnlCalTop
+            // 
+            pnlCalTop.Controls.Add(btnDay);
+            pnlCalTop.Controls.Add(btnWeek);
+            pnlCalTop.Controls.Add(btnMonth);
+            pnlCalTop.Controls.Add(label1);
+            pnlCalTop.Controls.Add(btnTomorrow);
+            pnlCalTop.Controls.Add(btnToday);
+            pnlCalTop.Controls.Add(btnNext);
+            pnlCalTop.Controls.Add(btnPrev);
+            pnlCalTop.Controls.Add(lblDateJob);
+            pnlCalTop.Controls.Add(lblJobsFound);
+            pnlCalTop.Dock = DockStyle.Top;
+            pnlCalTop.Location = new Point(3, 3);
+            pnlCalTop.Name = "pnlCalTop";
+            pnlCalTop.Size = new Size(1067, 116);
+            pnlCalTop.TabIndex = 1;
+            // 
+            // btnDay
+            // 
+            btnDay.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnDay.BackColor = Color.White;
+            btnDay.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnDay.FlatStyle = FlatStyle.Flat;
+            btnDay.Location = new Point(988, 90);
+            btnDay.Name = "btnDay";
+            btnDay.Size = new Size(65, 23);
+            btnDay.TabIndex = 9;
+            btnDay.Text = "Day";
+            btnDay.UseVisualStyleBackColor = false;
+            // 
+            // btnWeek
+            // 
+            btnWeek.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnWeek.BackColor = Color.FromArgb(225, 225, 225);
+            btnWeek.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnWeek.FlatStyle = FlatStyle.Flat;
+            btnWeek.Location = new Point(917, 90);
+            btnWeek.Name = "btnWeek";
+            btnWeek.Size = new Size(65, 23);
+            btnWeek.TabIndex = 8;
+            btnWeek.Text = "Week";
+            btnWeek.UseVisualStyleBackColor = false;
+            // 
+            // btnMonth
+            // 
+            btnMonth.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnMonth.BackColor = Color.White;
+            btnMonth.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnMonth.FlatStyle = FlatStyle.Flat;
+            btnMonth.Location = new Point(846, 90);
+            btnMonth.Name = "btnMonth";
+            btnMonth.Size = new Size(65, 23);
+            btnMonth.TabIndex = 7;
+            btnMonth.Text = "Month";
+            btnMonth.UseVisualStyleBackColor = false;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Light", 14.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.Gray;
+            label1.Location = new Point(613, 71);
+            label1.Name = "label1";
+            label1.Size = new Size(79, 25);
+            label1.TabIndex = 6;
+            label1.Text = "(20 Jobs)";
+            // 
+            // btnTomorrow
+            // 
+            btnTomorrow.BackColor = Color.White;
+            btnTomorrow.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnTomorrow.FlatStyle = FlatStyle.Flat;
+            btnTomorrow.Location = new Point(224, 90);
+            btnTomorrow.Name = "btnTomorrow";
+            btnTomorrow.Size = new Size(89, 23);
+            btnTomorrow.TabIndex = 5;
+            btnTomorrow.Text = "Tomorrow";
+            btnTomorrow.UseVisualStyleBackColor = false;
+            // 
+            // btnToday
+            // 
+            btnToday.BackColor = Color.White;
+            btnToday.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnToday.FlatStyle = FlatStyle.Flat;
+            btnToday.Location = new Point(143, 90);
+            btnToday.Name = "btnToday";
+            btnToday.Size = new Size(65, 23);
+            btnToday.TabIndex = 4;
+            btnToday.Text = "Today";
+            btnToday.UseVisualStyleBackColor = false;
+            // 
+            // btnNext
+            // 
+            btnNext.BackColor = Color.White;
+            btnNext.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnNext.FlatStyle = FlatStyle.Flat;
+            btnNext.Location = new Point(53, 90);
+            btnNext.Name = "btnNext";
+            btnNext.Size = new Size(49, 23);
+            btnNext.TabIndex = 3;
+            btnNext.Text = ">";
+            btnNext.UseVisualStyleBackColor = false;
+            btnNext.Click += btnNext_Click;
+            // 
+            // btnPrev
+            // 
+            btnPrev.BackColor = Color.White;
+            btnPrev.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
+            btnPrev.FlatStyle = FlatStyle.Flat;
+            btnPrev.Location = new Point(3, 90);
+            btnPrev.Name = "btnPrev";
+            btnPrev.Size = new Size(49, 23);
+            btnPrev.TabIndex = 2;
+            btnPrev.Text = "<";
+            btnPrev.UseVisualStyleBackColor = false;
+            // 
+            // lblDateJob
+            // 
+            lblDateJob.AutoSize = true;
+            lblDateJob.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblDateJob.Location = new Point(442, 71);
+            lblDateJob.Name = "lblDateJob";
+            lblDateJob.Size = new Size(175, 25);
+            lblDateJob.TabIndex = 1;
+            lblDateJob.Text = " Nov 15 - 21, 2026";
+            // 
+            // lblJobsFound
+            // 
+            lblJobsFound.AutoSize = true;
+            lblJobsFound.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblJobsFound.Location = new Point(523, 41);
+            lblJobsFound.Name = "lblJobsFound";
+            lblJobsFound.Size = new Size(100, 15);
+            lblJobsFound.TabIndex = 0;
+            lblJobsFound.Text = "106 job(s) found.";
+            // 
             // tabMessages
             // 
-            tabMessages.Controls.Add(tabMessages_ControlTabs);
+            tabMessages.BackColor = Color.FromArgb(212, 208, 200);
+            tabMessages.Controls.Add(flowLayoutPanel7);
             tabMessages.Location = new Point(4, 24);
             tabMessages.Name = "tabMessages";
             tabMessages.Padding = new Padding(3);
             tabMessages.Size = new Size(1087, 874);
             tabMessages.TabIndex = 2;
             tabMessages.Text = "Messages";
-            tabMessages.UseVisualStyleBackColor = true;
             // 
-            // tabMessages_ControlTabs
+            // flowLayoutPanel7
             // 
-            tabMessages_ControlTabs.Controls.Add(tabMessages_Messages);
-            tabMessages_ControlTabs.Dock = DockStyle.Fill;
-            tabMessages_ControlTabs.Location = new Point(3, 3);
-            tabMessages_ControlTabs.Name = "tabMessages_ControlTabs";
-            tabMessages_ControlTabs.SelectedIndex = 0;
-            tabMessages_ControlTabs.Size = new Size(1081, 868);
-            tabMessages_ControlTabs.TabIndex = 0;
+            flowLayoutPanel7.AutoScroll = true;
+            flowLayoutPanel7.Controls.Add(lblMsgDate);
+            flowLayoutPanel7.Dock = DockStyle.Fill;
+            flowLayoutPanel7.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel7.Location = new Point(3, 3);
+            flowLayoutPanel7.Name = "flowLayoutPanel7";
+            flowLayoutPanel7.Padding = new Padding(10);
+            flowLayoutPanel7.Size = new Size(1081, 868);
+            flowLayoutPanel7.TabIndex = 0;
+            flowLayoutPanel7.WrapContents = false;
             // 
-            // tabMessages_Messages
+            // lblMsgDate
             // 
-            tabMessages_Messages.Location = new Point(4, 24);
-            tabMessages_Messages.Name = "tabMessages_Messages";
-            tabMessages_Messages.Padding = new Padding(3);
-            tabMessages_Messages.Size = new Size(1073, 840);
-            tabMessages_Messages.TabIndex = 0;
-            tabMessages_Messages.Text = "Messages";
-            tabMessages_Messages.UseVisualStyleBackColor = true;
+            lblMsgDate.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblMsgDate.Location = new Point(13, 10);
+            lblMsgDate.Name = "lblMsgDate";
+            lblMsgDate.Size = new Size(215, 40);
+            lblMsgDate.TabIndex = 0;
+            lblMsgDate.Text = "December 11, 2026";
+            lblMsgDate.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // tabSearch
             // 
-            tabSearch.Controls.Add(tabSearch_ControlTabs);
+            tabSearch.BackColor = Color.FromArgb(212, 208, 200);
+            tabSearch.Controls.Add(btnSearch_Search);
+            tabSearch.Controls.Add(groupBoxJobAndCostumer);
+            tabSearch.Controls.Add(groupBoxDateRange);
             tabSearch.Location = new Point(4, 24);
             tabSearch.Name = "tabSearch";
             tabSearch.Padding = new Padding(3);
             tabSearch.Size = new Size(1087, 874);
             tabSearch.TabIndex = 3;
             tabSearch.Text = "Search";
-            tabSearch.UseVisualStyleBackColor = true;
             // 
-            // tabSearch_ControlTabs
+            // btnSearch_Search
             // 
-            tabSearch_ControlTabs.Controls.Add(tabSearch_Search);
-            tabSearch_ControlTabs.Dock = DockStyle.Fill;
-            tabSearch_ControlTabs.Location = new Point(3, 3);
-            tabSearch_ControlTabs.Name = "tabSearch_ControlTabs";
-            tabSearch_ControlTabs.SelectedIndex = 0;
-            tabSearch_ControlTabs.Size = new Size(1081, 868);
-            tabSearch_ControlTabs.TabIndex = 0;
+            btnSearch_Search.Location = new Point(978, 507);
+            btnSearch_Search.Name = "btnSearch_Search";
+            btnSearch_Search.Size = new Size(101, 35);
+            btnSearch_Search.TabIndex = 70;
+            btnSearch_Search.Text = "Search";
+            btnSearch_Search.UseVisualStyleBackColor = true;
             // 
-            // tabSearch_Search
+            // groupBoxJobAndCostumer
             // 
-            tabSearch_Search.BackColor = Color.Transparent;
-            tabSearch_Search.Location = new Point(4, 24);
-            tabSearch_Search.Name = "tabSearch_Search";
-            tabSearch_Search.Padding = new Padding(3);
-            tabSearch_Search.Size = new Size(1073, 840);
-            tabSearch_Search.TabIndex = 0;
-            tabSearch_Search.Text = "Search";
+            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_PostalZip);
+            groupBoxJobAndCostumer.Controls.Add(comboBoxSearch_Show);
+            groupBoxJobAndCostumer.Controls.Add(comboBoxSearch_Status);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Item);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Email);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_City);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Address);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Name);
+            groupBoxJobAndCostumer.Controls.Add(lblShow);
+            groupBoxJobAndCostumer.Controls.Add(lblSearch_Status);
+            groupBoxJobAndCostumer.Controls.Add(lblTech);
+            groupBoxJobAndCostumer.Controls.Add(lblItem);
+            groupBoxJobAndCostumer.Controls.Add(lblSearch_PostalZip);
+            groupBoxJobAndCostumer.Controls.Add(lblSearch_Email);
+            groupBoxJobAndCostumer.Controls.Add(lblSearch_City);
+            groupBoxJobAndCostumer.Controls.Add(lblSearch_Addresss);
+            groupBoxJobAndCostumer.Controls.Add(lblName);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxCompanyName);
+            groupBoxJobAndCostumer.Controls.Add(lblComapnyName);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxPhone);
+            groupBoxJobAndCostumer.Controls.Add(lblPhone);
+            groupBoxJobAndCostumer.Controls.Add(txtBoxJobID);
+            groupBoxJobAndCostumer.Controls.Add(comboBoxSearch_Tech);
+            groupBoxJobAndCostumer.Controls.Add(lblJobID);
+            groupBoxJobAndCostumer.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            groupBoxJobAndCostumer.ForeColor = SystemColors.MenuHighlight;
+            groupBoxJobAndCostumer.Location = new Point(8, 97);
+            groupBoxJobAndCostumer.Name = "groupBoxJobAndCostumer";
+            groupBoxJobAndCostumer.Size = new Size(1071, 404);
+            groupBoxJobAndCostumer.TabIndex = 69;
+            groupBoxJobAndCostumer.TabStop = false;
+            groupBoxJobAndCostumer.Text = "Job and Costumer";
+            // 
+            // txtBoxSearch_PostalZip
+            // 
+            txtBoxSearch_PostalZip.Location = new Point(393, 167);
+            txtBoxSearch_PostalZip.Name = "txtBoxSearch_PostalZip";
+            txtBoxSearch_PostalZip.Size = new Size(100, 23);
+            txtBoxSearch_PostalZip.TabIndex = 88;
+            // 
+            // comboBoxSearch_Show
+            // 
+            comboBoxSearch_Show.FormattingEnabled = true;
+            comboBoxSearch_Show.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
+            comboBoxSearch_Show.Location = new Point(136, 312);
+            comboBoxSearch_Show.Name = "comboBoxSearch_Show";
+            comboBoxSearch_Show.Size = new Size(232, 23);
+            comboBoxSearch_Show.TabIndex = 87;
+            // 
+            // comboBoxSearch_Status
+            // 
+            comboBoxSearch_Status.FormattingEnabled = true;
+            comboBoxSearch_Status.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
+            comboBoxSearch_Status.Location = new Point(136, 283);
+            comboBoxSearch_Status.Name = "comboBoxSearch_Status";
+            comboBoxSearch_Status.Size = new Size(232, 23);
+            comboBoxSearch_Status.TabIndex = 86;
+            // 
+            // txtBoxSearch_Item
+            // 
+            txtBoxSearch_Item.Location = new Point(136, 225);
+            txtBoxSearch_Item.Name = "txtBoxSearch_Item";
+            txtBoxSearch_Item.Size = new Size(170, 23);
+            txtBoxSearch_Item.TabIndex = 85;
+            // 
+            // txtBoxSearch_Email
+            // 
+            txtBoxSearch_Email.Location = new Point(136, 196);
+            txtBoxSearch_Email.Name = "txtBoxSearch_Email";
+            txtBoxSearch_Email.Size = new Size(170, 23);
+            txtBoxSearch_Email.TabIndex = 84;
+            // 
+            // txtBoxSearch_City
+            // 
+            txtBoxSearch_City.Location = new Point(136, 167);
+            txtBoxSearch_City.Name = "txtBoxSearch_City";
+            txtBoxSearch_City.Size = new Size(170, 23);
+            txtBoxSearch_City.TabIndex = 83;
+            // 
+            // txtBoxSearch_Address
+            // 
+            txtBoxSearch_Address.Location = new Point(136, 138);
+            txtBoxSearch_Address.Name = "txtBoxSearch_Address";
+            txtBoxSearch_Address.Size = new Size(170, 23);
+            txtBoxSearch_Address.TabIndex = 82;
+            // 
+            // txtBoxSearch_Name
+            // 
+            txtBoxSearch_Name.Location = new Point(136, 109);
+            txtBoxSearch_Name.Name = "txtBoxSearch_Name";
+            txtBoxSearch_Name.Size = new Size(170, 23);
+            txtBoxSearch_Name.TabIndex = 81;
+            // 
+            // lblShow
+            // 
+            lblShow.AutoSize = true;
+            lblShow.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblShow.ForeColor = SystemColors.InfoText;
+            lblShow.Location = new Point(21, 320);
+            lblShow.Name = "lblShow";
+            lblShow.Size = new Size(41, 15);
+            lblShow.TabIndex = 80;
+            lblShow.Text = "Show:";
+            // 
+            // lblSearch_Status
+            // 
+            lblSearch_Status.AutoSize = true;
+            lblSearch_Status.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSearch_Status.ForeColor = SystemColors.InfoText;
+            lblSearch_Status.Location = new Point(21, 291);
+            lblSearch_Status.Name = "lblSearch_Status";
+            lblSearch_Status.Size = new Size(45, 15);
+            lblSearch_Status.TabIndex = 79;
+            lblSearch_Status.Text = "Status:";
+            // 
+            // lblTech
+            // 
+            lblTech.AutoSize = true;
+            lblTech.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTech.ForeColor = SystemColors.InfoText;
+            lblTech.Location = new Point(21, 262);
+            lblTech.Name = "lblTech";
+            lblTech.Size = new Size(36, 15);
+            lblTech.TabIndex = 78;
+            lblTech.Text = "Tech:";
+            // 
+            // lblItem
+            // 
+            lblItem.AutoSize = true;
+            lblItem.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblItem.ForeColor = SystemColors.InfoText;
+            lblItem.Location = new Point(21, 233);
+            lblItem.Name = "lblItem";
+            lblItem.Size = new Size(37, 15);
+            lblItem.TabIndex = 77;
+            lblItem.Text = "Item:";
+            // 
+            // lblSearch_PostalZip
+            // 
+            lblSearch_PostalZip.AutoSize = true;
+            lblSearch_PostalZip.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSearch_PostalZip.ForeColor = SystemColors.InfoText;
+            lblSearch_PostalZip.Location = new Point(322, 175);
+            lblSearch_PostalZip.Name = "lblSearch_PostalZip";
+            lblSearch_PostalZip.Size = new Size(65, 15);
+            lblSearch_PostalZip.TabIndex = 76;
+            lblSearch_PostalZip.Text = "Postal/Zip:";
+            // 
+            // lblSearch_Email
+            // 
+            lblSearch_Email.AutoSize = true;
+            lblSearch_Email.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSearch_Email.ForeColor = SystemColors.InfoText;
+            lblSearch_Email.Location = new Point(21, 204);
+            lblSearch_Email.Name = "lblSearch_Email";
+            lblSearch_Email.Size = new Size(39, 15);
+            lblSearch_Email.TabIndex = 75;
+            lblSearch_Email.Text = "Email:";
+            // 
+            // lblSearch_City
+            // 
+            lblSearch_City.AutoSize = true;
+            lblSearch_City.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSearch_City.ForeColor = SystemColors.InfoText;
+            lblSearch_City.Location = new Point(21, 175);
+            lblSearch_City.Name = "lblSearch_City";
+            lblSearch_City.Size = new Size(31, 15);
+            lblSearch_City.TabIndex = 74;
+            lblSearch_City.Text = "City:";
+            // 
+            // lblSearch_Addresss
+            // 
+            lblSearch_Addresss.AutoSize = true;
+            lblSearch_Addresss.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSearch_Addresss.ForeColor = SystemColors.InfoText;
+            lblSearch_Addresss.Location = new Point(21, 146);
+            lblSearch_Addresss.Name = "lblSearch_Addresss";
+            lblSearch_Addresss.Size = new Size(54, 15);
+            lblSearch_Addresss.TabIndex = 73;
+            lblSearch_Addresss.Text = "Address:";
+            // 
+            // lblName
+            // 
+            lblName.AutoSize = true;
+            lblName.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblName.ForeColor = SystemColors.InfoText;
+            lblName.Location = new Point(21, 117);
+            lblName.Name = "lblName";
+            lblName.Size = new Size(43, 15);
+            lblName.TabIndex = 72;
+            lblName.Text = "Name:";
+            lblName.Click += lblName_Click;
+            // 
+            // txtBoxCompanyName
+            // 
+            txtBoxCompanyName.Location = new Point(136, 80);
+            txtBoxCompanyName.Name = "txtBoxCompanyName";
+            txtBoxCompanyName.Size = new Size(170, 23);
+            txtBoxCompanyName.TabIndex = 71;
+            // 
+            // lblComapnyName
+            // 
+            lblComapnyName.AutoSize = true;
+            lblComapnyName.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblComapnyName.ForeColor = SystemColors.InfoText;
+            lblComapnyName.Location = new Point(21, 88);
+            lblComapnyName.Name = "lblComapnyName";
+            lblComapnyName.Size = new Size(97, 15);
+            lblComapnyName.TabIndex = 70;
+            lblComapnyName.Text = "Company Name:";
+            // 
+            // txtBoxPhone
+            // 
+            txtBoxPhone.Location = new Point(136, 49);
+            txtBoxPhone.Name = "txtBoxPhone";
+            txtBoxPhone.Size = new Size(170, 23);
+            txtBoxPhone.TabIndex = 69;
+            // 
+            // lblPhone
+            // 
+            lblPhone.AutoSize = true;
+            lblPhone.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPhone.ForeColor = SystemColors.InfoText;
+            lblPhone.Location = new Point(21, 59);
+            lblPhone.Name = "lblPhone";
+            lblPhone.Size = new Size(45, 15);
+            lblPhone.TabIndex = 68;
+            lblPhone.Text = "Phone:";
+            // 
+            // txtBoxJobID
+            // 
+            txtBoxJobID.Location = new Point(136, 20);
+            txtBoxJobID.Name = "txtBoxJobID";
+            txtBoxJobID.Size = new Size(100, 23);
+            txtBoxJobID.TabIndex = 67;
+            // 
+            // comboBoxSearch_Tech
+            // 
+            comboBoxSearch_Tech.FormattingEnabled = true;
+            comboBoxSearch_Tech.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
+            comboBoxSearch_Tech.Location = new Point(136, 254);
+            comboBoxSearch_Tech.Name = "comboBoxSearch_Tech";
+            comboBoxSearch_Tech.Size = new Size(232, 23);
+            comboBoxSearch_Tech.TabIndex = 66;
+            // 
+            // lblJobID
+            // 
+            lblJobID.AutoSize = true;
+            lblJobID.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblJobID.ForeColor = SystemColors.InfoText;
+            lblJobID.Location = new Point(21, 28);
+            lblJobID.Name = "lblJobID";
+            lblJobID.Size = new Size(45, 15);
+            lblJobID.TabIndex = 53;
+            lblJobID.Text = "Job ID:";
+            // 
+            // groupBoxDateRange
+            // 
+            groupBoxDateRange.Controls.Add(txtBoxToDateRange);
+            groupBoxDateRange.Controls.Add(txtBoxFromDateRange);
+            groupBoxDateRange.Controls.Add(comboBoxJobDate);
+            groupBoxDateRange.Controls.Add(label3);
+            groupBoxDateRange.Controls.Add(label4);
+            groupBoxDateRange.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            groupBoxDateRange.ForeColor = SystemColors.MenuHighlight;
+            groupBoxDateRange.Location = new Point(8, 32);
+            groupBoxDateRange.Name = "groupBoxDateRange";
+            groupBoxDateRange.Size = new Size(1071, 59);
+            groupBoxDateRange.TabIndex = 53;
+            groupBoxDateRange.TabStop = false;
+            groupBoxDateRange.Text = "Date Range";
+            // 
+            // txtBoxToDateRange
+            // 
+            txtBoxToDateRange.Location = new Point(269, 25);
+            txtBoxToDateRange.Name = "txtBoxToDateRange";
+            txtBoxToDateRange.Size = new Size(170, 23);
+            txtBoxToDateRange.TabIndex = 68;
+            // 
+            // txtBoxFromDateRange
+            // 
+            txtBoxFromDateRange.Location = new Point(66, 25);
+            txtBoxFromDateRange.Name = "txtBoxFromDateRange";
+            txtBoxFromDateRange.Size = new Size(170, 23);
+            txtBoxFromDateRange.TabIndex = 67;
+            // 
+            // comboBoxJobDate
+            // 
+            comboBoxJobDate.FormattingEnabled = true;
+            comboBoxJobDate.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
+            comboBoxJobDate.Location = new Point(445, 25);
+            comboBoxJobDate.Name = "comboBoxJobDate";
+            comboBoxJobDate.Size = new Size(256, 23);
+            comboBoxJobDate.TabIndex = 66;
+            comboBoxJobDate.Text = "Job Date";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = SystemColors.InfoText;
+            label3.Location = new Point(244, 28);
+            label3.Name = "label3";
+            label3.Size = new Size(19, 15);
+            label3.TabIndex = 54;
+            label3.Text = "to";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = SystemColors.InfoText;
+            label4.Location = new Point(21, 28);
+            label4.Name = "label4";
+            label4.Size = new Size(39, 15);
+            label4.TabIndex = 53;
+            label4.Text = "From:";
             // 
             // tabReports
             // 
@@ -1368,7 +2070,7 @@
             tabReports_Technicians.Location = new Point(4, 24);
             tabReports_Technicians.Name = "tabReports_Technicians";
             tabReports_Technicians.Padding = new Padding(3);
-            tabReports_Technicians.Size = new Size(1073, 902);
+            tabReports_Technicians.Size = new Size(1073, 840);
             tabReports_Technicians.TabIndex = 2;
             tabReports_Technicians.Text = "Technicians";
             tabReports_Technicians.UseVisualStyleBackColor = true;
@@ -1415,7 +2117,7 @@
             tabSettings_Technicians.Location = new Point(4, 24);
             tabSettings_Technicians.Name = "tabSettings_Technicians";
             tabSettings_Technicians.Padding = new Padding(3);
-            tabSettings_Technicians.Size = new Size(1073, 902);
+            tabSettings_Technicians.Size = new Size(1073, 840);
             tabSettings_Technicians.TabIndex = 1;
             tabSettings_Technicians.Text = "Technicians";
             tabSettings_Technicians.UseVisualStyleBackColor = true;
@@ -1445,7 +2147,7 @@
             tabSettings_System.Location = new Point(4, 24);
             tabSettings_System.Name = "tabSettings_System";
             tabSettings_System.Padding = new Padding(3);
-            tabSettings_System.Size = new Size(1073, 902);
+            tabSettings_System.Size = new Size(1073, 840);
             tabSettings_System.TabIndex = 4;
             tabSettings_System.Text = "System";
             tabSettings_System.UseVisualStyleBackColor = true;
@@ -1455,7 +2157,7 @@
             tabSettings_Reports.Location = new Point(4, 24);
             tabSettings_Reports.Name = "tabSettings_Reports";
             tabSettings_Reports.Padding = new Padding(3);
-            tabSettings_Reports.Size = new Size(1073, 902);
+            tabSettings_Reports.Size = new Size(1073, 840);
             tabSettings_Reports.TabIndex = 5;
             tabSettings_Reports.Text = "Reports";
             tabSettings_Reports.UseVisualStyleBackColor = true;
@@ -1465,7 +2167,7 @@
             tabSettings_Integrations.Location = new Point(4, 24);
             tabSettings_Integrations.Name = "tabSettings_Integrations";
             tabSettings_Integrations.Padding = new Padding(3);
-            tabSettings_Integrations.Size = new Size(1073, 902);
+            tabSettings_Integrations.Size = new Size(1073, 840);
             tabSettings_Integrations.TabIndex = 6;
             tabSettings_Integrations.Text = "Integrations";
             tabSettings_Integrations.UseVisualStyleBackColor = true;
@@ -1502,358 +2204,6 @@
             lblUserName.TabIndex = 0;
             lblUserName.Text = "Name";
             // 
-            // pnlCalTop
-            // 
-            pnlCalTop.Controls.Add(btnDay);
-            pnlCalTop.Controls.Add(btnWeek);
-            pnlCalTop.Controls.Add(btnMonth);
-            pnlCalTop.Controls.Add(label1);
-            pnlCalTop.Controls.Add(btnTomorrow);
-            pnlCalTop.Controls.Add(btnToday);
-            pnlCalTop.Controls.Add(btnNext);
-            pnlCalTop.Controls.Add(btnPrev);
-            pnlCalTop.Controls.Add(lblDateJob);
-            pnlCalTop.Controls.Add(lblJobsFound);
-            pnlCalTop.Dock = DockStyle.Top;
-            pnlCalTop.Location = new Point(3, 3);
-            pnlCalTop.Name = "pnlCalTop";
-            pnlCalTop.Size = new Size(1067, 116);
-            pnlCalTop.TabIndex = 1;
-            // 
-            // lblDateJob
-            // 
-            lblDateJob.AutoSize = true;
-            lblDateJob.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
-            lblDateJob.Location = new Point(442, 71);
-            lblDateJob.Name = "lblDateJob";
-            lblDateJob.Size = new Size(175, 25);
-            lblDateJob.TabIndex = 1;
-            lblDateJob.Text = " Nov 15 - 21, 2026";
-            // 
-            // lblJobsFound
-            // 
-            lblJobsFound.AutoSize = true;
-            lblJobsFound.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblJobsFound.Location = new Point(523, 41);
-            lblJobsFound.Name = "lblJobsFound";
-            lblJobsFound.Size = new Size(100, 15);
-            lblJobsFound.TabIndex = 0;
-            lblJobsFound.Text = "106 job(s) found.";
-            // 
-            // btnPrev
-            // 
-            btnPrev.BackColor = Color.White;
-            btnPrev.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnPrev.FlatStyle = FlatStyle.Flat;
-            btnPrev.Location = new Point(3, 90);
-            btnPrev.Name = "btnPrev";
-            btnPrev.Size = new Size(49, 23);
-            btnPrev.TabIndex = 2;
-            btnPrev.Text = "<";
-            btnPrev.UseVisualStyleBackColor = false;
-            // 
-            // btnNext
-            // 
-            btnNext.BackColor = Color.White;
-            btnNext.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnNext.FlatStyle = FlatStyle.Flat;
-            btnNext.Location = new Point(53, 90);
-            btnNext.Name = "btnNext";
-            btnNext.Size = new Size(49, 23);
-            btnNext.TabIndex = 3;
-            btnNext.Text = ">";
-            btnNext.UseVisualStyleBackColor = false;
-            btnNext.Click += btnNext_Click;
-            // 
-            // btnToday
-            // 
-            btnToday.BackColor = Color.White;
-            btnToday.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnToday.FlatStyle = FlatStyle.Flat;
-            btnToday.Location = new Point(143, 90);
-            btnToday.Name = "btnToday";
-            btnToday.Size = new Size(65, 23);
-            btnToday.TabIndex = 4;
-            btnToday.Text = "Today";
-            btnToday.UseVisualStyleBackColor = false;
-            // 
-            // btnTomorrow
-            // 
-            btnTomorrow.BackColor = Color.White;
-            btnTomorrow.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnTomorrow.FlatStyle = FlatStyle.Flat;
-            btnTomorrow.Location = new Point(224, 90);
-            btnTomorrow.Name = "btnTomorrow";
-            btnTomorrow.Size = new Size(89, 23);
-            btnTomorrow.TabIndex = 5;
-            btnTomorrow.Text = "Tomorrow";
-            btnTomorrow.UseVisualStyleBackColor = false;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI Light", 14.25F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.Gray;
-            label1.Location = new Point(613, 71);
-            label1.Name = "label1";
-            label1.Size = new Size(79, 25);
-            label1.TabIndex = 6;
-            label1.Text = "(20 Jobs)";
-            // 
-            // btnMonth
-            // 
-            btnMonth.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            btnMonth.BackColor = Color.White;
-            btnMonth.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnMonth.FlatStyle = FlatStyle.Flat;
-            btnMonth.Location = new Point(846, 90);
-            btnMonth.Name = "btnMonth";
-            btnMonth.Size = new Size(65, 23);
-            btnMonth.TabIndex = 7;
-            btnMonth.Text = "Month";
-            btnMonth.UseVisualStyleBackColor = false;
-            // 
-            // btnWeek
-            // 
-            btnWeek.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            btnWeek.BackColor = Color.FromArgb(225, 225, 225);
-            btnWeek.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnWeek.FlatStyle = FlatStyle.Flat;
-            btnWeek.Location = new Point(917, 90);
-            btnWeek.Name = "btnWeek";
-            btnWeek.Size = new Size(65, 23);
-            btnWeek.TabIndex = 8;
-            btnWeek.Text = "Week";
-            btnWeek.UseVisualStyleBackColor = false;
-            // 
-            // btnDay
-            // 
-            btnDay.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            btnDay.BackColor = Color.White;
-            btnDay.FlatAppearance.BorderColor = Color.FromArgb(190, 190, 190);
-            btnDay.FlatStyle = FlatStyle.Flat;
-            btnDay.Location = new Point(988, 90);
-            btnDay.Name = "btnDay";
-            btnDay.Size = new Size(65, 23);
-            btnDay.TabIndex = 9;
-            btnDay.Text = "Day";
-            btnDay.UseVisualStyleBackColor = false;
-            // 
-            // tlpWeek
-            // 
-            tlpWeek.BackColor = Color.White;
-            tlpWeek.CellBorderStyle = TableLayoutPanelCellBorderStyle.Single;
-            tlpWeek.ColumnCount = 7;
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 14.2857141F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 20F));
-            tlpWeek.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 20F));
-            tlpWeek.Controls.Add(flowLayoutPanel6, 6, 1);
-            tlpWeek.Controls.Add(flowLayoutPanel5, 5, 1);
-            tlpWeek.Controls.Add(flowLayoutPanel4, 4, 1);
-            tlpWeek.Controls.Add(flowLayoutPanel3, 3, 1);
-            tlpWeek.Controls.Add(flowLayoutPanel2, 2, 1);
-            tlpWeek.Controls.Add(flowLayoutPanel1, 1, 1);
-            tlpWeek.Controls.Add(lblSat, 6, 0);
-            tlpWeek.Controls.Add(lblFri, 5, 0);
-            tlpWeek.Controls.Add(lblThu, 4, 0);
-            tlpWeek.Controls.Add(lblWed, 3, 0);
-            tlpWeek.Controls.Add(lblTue, 2, 0);
-            tlpWeek.Controls.Add(lblMon, 1, 0);
-            tlpWeek.Controls.Add(lblSun, 0, 0);
-            tlpWeek.Controls.Add(flpSun, 0, 1);
-            tlpWeek.Dock = DockStyle.Fill;
-            tlpWeek.ForeColor = Color.DarkBlue;
-            tlpWeek.Location = new Point(3, 119);
-            tlpWeek.Name = "tlpWeek";
-            tlpWeek.RowCount = 2;
-            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Absolute, 32F));
-            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
-            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
-            tlpWeek.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
-            tlpWeek.Size = new Size(1067, 718);
-            tlpWeek.TabIndex = 2;
-            // 
-            // lblSun
-            // 
-            lblSun.BackColor = Color.FromArgb(65, 105, 170);
-            lblSun.Dock = DockStyle.Fill;
-            lblSun.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblSun.ForeColor = Color.White;
-            lblSun.Location = new Point(4, 1);
-            lblSun.Name = "lblSun";
-            lblSun.Size = new Size(145, 32);
-            lblSun.TabIndex = 0;
-            lblSun.Text = " Sun 11/15";
-            lblSun.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblMon
-            // 
-            lblMon.BackColor = Color.FromArgb(65, 105, 170);
-            lblMon.Dock = DockStyle.Fill;
-            lblMon.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblMon.ForeColor = Color.White;
-            lblMon.Location = new Point(156, 1);
-            lblMon.Name = "lblMon";
-            lblMon.Size = new Size(145, 32);
-            lblMon.TabIndex = 1;
-            lblMon.Text = "Mon 11/16";
-            lblMon.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblTue
-            // 
-            lblTue.BackColor = Color.FromArgb(65, 105, 170);
-            lblTue.Dock = DockStyle.Fill;
-            lblTue.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblTue.ForeColor = Color.White;
-            lblTue.Location = new Point(308, 1);
-            lblTue.Name = "lblTue";
-            lblTue.Size = new Size(145, 32);
-            lblTue.TabIndex = 2;
-            lblTue.Text = "Tue 11/17";
-            lblTue.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblWed
-            // 
-            lblWed.BackColor = Color.FromArgb(65, 105, 170);
-            lblWed.Dock = DockStyle.Fill;
-            lblWed.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblWed.ForeColor = Color.White;
-            lblWed.Location = new Point(460, 1);
-            lblWed.Name = "lblWed";
-            lblWed.Size = new Size(145, 32);
-            lblWed.TabIndex = 3;
-            lblWed.Text = "Wed 11/18";
-            lblWed.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblThu
-            // 
-            lblThu.BackColor = Color.FromArgb(65, 105, 170);
-            lblThu.Dock = DockStyle.Fill;
-            lblThu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblThu.ForeColor = Color.White;
-            lblThu.Location = new Point(612, 1);
-            lblThu.Name = "lblThu";
-            lblThu.Size = new Size(145, 32);
-            lblThu.TabIndex = 4;
-            lblThu.Text = "Thu 11/19";
-            lblThu.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblFri
-            // 
-            lblFri.BackColor = Color.FromArgb(65, 105, 170);
-            lblFri.Dock = DockStyle.Fill;
-            lblFri.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblFri.ForeColor = Color.White;
-            lblFri.Location = new Point(764, 1);
-            lblFri.Name = "lblFri";
-            lblFri.Size = new Size(145, 32);
-            lblFri.TabIndex = 5;
-            lblFri.Text = "Fri 11/20";
-            lblFri.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblSat
-            // 
-            lblSat.BackColor = Color.FromArgb(65, 105, 170);
-            lblSat.Dock = DockStyle.Fill;
-            lblSat.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            lblSat.ForeColor = Color.White;
-            lblSat.Location = new Point(916, 1);
-            lblSat.Name = "lblSat";
-            lblSat.Size = new Size(147, 32);
-            lblSat.TabIndex = 6;
-            lblSat.Text = "Sat 11/21";
-            lblSat.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // flpSun
-            // 
-            flpSun.AutoScroll = true;
-            flpSun.Dock = DockStyle.Fill;
-            flpSun.FlowDirection = FlowDirection.TopDown;
-            flpSun.Location = new Point(4, 37);
-            flpSun.Name = "flpSun";
-            flpSun.Padding = new Padding(2);
-            flpSun.Size = new Size(145, 677);
-            flpSun.TabIndex = 7;
-            flpSun.WrapContents = false;
-            // 
-            // flowLayoutPanel1
-            // 
-            flowLayoutPanel1.AutoScroll = true;
-            flowLayoutPanel1.Dock = DockStyle.Fill;
-            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel1.Location = new Point(156, 37);
-            flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Padding = new Padding(2);
-            flowLayoutPanel1.Size = new Size(145, 677);
-            flowLayoutPanel1.TabIndex = 8;
-            flowLayoutPanel1.WrapContents = false;
-            // 
-            // flowLayoutPanel2
-            // 
-            flowLayoutPanel2.AutoScroll = true;
-            flowLayoutPanel2.Dock = DockStyle.Fill;
-            flowLayoutPanel2.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel2.Location = new Point(308, 37);
-            flowLayoutPanel2.Name = "flowLayoutPanel2";
-            flowLayoutPanel2.Padding = new Padding(2);
-            flowLayoutPanel2.Size = new Size(145, 677);
-            flowLayoutPanel2.TabIndex = 9;
-            flowLayoutPanel2.WrapContents = false;
-            // 
-            // flowLayoutPanel3
-            // 
-            flowLayoutPanel3.AutoScroll = true;
-            flowLayoutPanel3.Dock = DockStyle.Fill;
-            flowLayoutPanel3.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel3.Location = new Point(460, 37);
-            flowLayoutPanel3.Name = "flowLayoutPanel3";
-            flowLayoutPanel3.Padding = new Padding(2);
-            flowLayoutPanel3.Size = new Size(145, 677);
-            flowLayoutPanel3.TabIndex = 10;
-            flowLayoutPanel3.WrapContents = false;
-            // 
-            // flowLayoutPanel4
-            // 
-            flowLayoutPanel4.AutoScroll = true;
-            flowLayoutPanel4.Dock = DockStyle.Fill;
-            flowLayoutPanel4.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel4.Location = new Point(612, 37);
-            flowLayoutPanel4.Name = "flowLayoutPanel4";
-            flowLayoutPanel4.Padding = new Padding(2);
-            flowLayoutPanel4.Size = new Size(145, 677);
-            flowLayoutPanel4.TabIndex = 11;
-            flowLayoutPanel4.WrapContents = false;
-            // 
-            // flowLayoutPanel5
-            // 
-            flowLayoutPanel5.AutoScroll = true;
-            flowLayoutPanel5.Dock = DockStyle.Fill;
-            flowLayoutPanel5.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel5.Location = new Point(764, 37);
-            flowLayoutPanel5.Name = "flowLayoutPanel5";
-            flowLayoutPanel5.Padding = new Padding(2);
-            flowLayoutPanel5.Size = new Size(145, 677);
-            flowLayoutPanel5.TabIndex = 12;
-            flowLayoutPanel5.WrapContents = false;
-            // 
-            // flowLayoutPanel6
-            // 
-            flowLayoutPanel6.AutoScroll = true;
-            flowLayoutPanel6.Dock = DockStyle.Fill;
-            flowLayoutPanel6.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel6.Location = new Point(916, 37);
-            flowLayoutPanel6.Name = "flowLayoutPanel6";
-            flowLayoutPanel6.Padding = new Padding(2);
-            flowLayoutPanel6.Size = new Size(147, 677);
-            flowLayoutPanel6.TabIndex = 13;
-            flowLayoutPanel6.WrapContents = false;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -1871,12 +2221,12 @@
             tabAddJob_Job.ResumeLayout(false);
             tabAddJob_Job.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            groupBox3.ResumeLayout(false);
-            groupBox3.PerformLayout();
-            groupBox2.ResumeLayout(false);
-            groupBox2.PerformLayout();
-            groupBox1.ResumeLayout(false);
-            groupBox1.PerformLayout();
+            groupBoxPendingClose.ResumeLayout(false);
+            groupBoxPendingClose.PerformLayout();
+            groupBoxCancelled.ResumeLayout(false);
+            groupBoxCancelled.PerformLayout();
+            groupBoxAppointmen.ResumeLayout(false);
+            groupBoxAppointmen.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)webViewMap).EndInit();
             ((System.ComponentModel.ISupportInitialize)picWebView).EndInit();
             tabJobs.ResumeLayout(false);
@@ -1886,19 +2236,22 @@
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             tabJobs_Calendar.ResumeLayout(false);
+            tlpWeek.ResumeLayout(false);
+            pnlCalTop.ResumeLayout(false);
+            pnlCalTop.PerformLayout();
             tabMessages.ResumeLayout(false);
-            tabMessages_ControlTabs.ResumeLayout(false);
+            flowLayoutPanel7.ResumeLayout(false);
             tabSearch.ResumeLayout(false);
-            tabSearch_ControlTabs.ResumeLayout(false);
+            groupBoxJobAndCostumer.ResumeLayout(false);
+            groupBoxJobAndCostumer.PerformLayout();
+            groupBoxDateRange.ResumeLayout(false);
+            groupBoxDateRange.PerformLayout();
             tabReports.ResumeLayout(false);
             tabReports_ControlTabs.ResumeLayout(false);
             tabSettings.ResumeLayout(false);
             tabSettings_ControlTabs.ResumeLayout(false);
             pnlUser.ResumeLayout(false);
             pnlUser.PerformLayout();
-            pnlCalTop.ResumeLayout(false);
-            pnlCalTop.PerformLayout();
-            tlpWeek.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -1916,10 +2269,6 @@
         private TabControl tabJobs_ControlTabs;
         private TabPage tabJobs_JobList;
         private TabPage tabJobs_Calendar;
-        private TabControl tabMessages_ControlTabs;
-        private TabPage tabMessages_Messages;
-        private TabControl tabSearch_ControlTabs;
-        private TabPage tabSearch_Search;
         private TabControl tabReports_ControlTabs;
         private TabPage tabReoprts_Payments;
         private TabPage tabReports_Technicians;
@@ -1941,7 +2290,7 @@
         private ListBox lstAddressSuggestions;
         private PictureBox pictureBox1;
         private TextBox txtCity;
-        private GroupBox groupBox3;
+        private GroupBox groupBoxPendingClose;
         private Button btnClose;
         private Button btnRecPayment;
         private TextBox txtBalance;
@@ -1955,10 +2304,10 @@
         private TextBox txtAddCharge;
         private Label AdditionalCharge;
         private ComboBox comboPayMethod;
-        private TextBox textBox6;
+        private TextBox textBoxPaymentBilling;
         private Label lblPaymentMethod;
         private Label lblPaymentBilling;
-        private GroupBox groupBox2;
+        private GroupBox groupBoxCancelled;
         private TextBox txtReasonCancel;
         private ComboBox comboWho;
         private Label lblWhy;
@@ -1973,7 +2322,7 @@
         private RadioButton radioButtonWhite;
         private Button btnSaveJob;
         private DateTimePicker dateTimeJobCreated;
-        private GroupBox groupBox1;
+        private GroupBox groupBoxAppointmen;
         private ComboBox comboEndTIme;
         private ComboBox comboStartTime;
         private Button btnClearAppt;
@@ -2052,5 +2401,39 @@
         private FlowLayoutPanel flowLayoutPanel3;
         private FlowLayoutPanel flowLayoutPanel2;
         private FlowLayoutPanel flowLayoutPanel1;
+        private FlowLayoutPanel flowLayoutPanel7;
+        private Label lblMsgDate;
+        private GroupBox groupBoxDateRange;
+        private ComboBox comboBoxJobDate;
+        private Label label3;
+        private Label label4;
+        private GroupBox groupBoxJobAndCostumer;
+        private TextBox txtBoxJobID;
+        private ComboBox comboBoxSearch_Tech;
+        private Label lblJobID;
+        private TextBox txtBoxToDateRange;
+        private TextBox txtBoxFromDateRange;
+        private Label lblComapnyName;
+        private TextBox txtBoxPhone;
+        private Label lblPhone;
+        private Label lblTech;
+        private Label lblItem;
+        private Label lblSearch_PostalZip;
+        private Label lblSearch_Email;
+        private Label lblSearch_City;
+        private Label lblSearch_Addresss;
+        private Label lblName;
+        private TextBox txtBoxCompanyName;
+        private Label lblShow;
+        private Label lblSearch_Status;
+        private TextBox txtBoxSearch_Name;
+        private TextBox txtBoxSearch_City;
+        private TextBox txtBoxSearch_Address;
+        private TextBox txtBoxSearch_Item;
+        private TextBox txtBoxSearch_Email;
+        private TextBox txtBoxSearch_PostalZip;
+        private ComboBox comboBoxSearch_Show;
+        private ComboBox comboBoxSearch_Status;
+        private Button btnSearch_Search;
     }
 }
