@@ -249,11 +249,15 @@ namespace Garage_Door_Services
         }
 
 
-      
+
         private void label22_Click(object sender, EventArgs e)
         {
 
         }
 
+        private void btnNext_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
