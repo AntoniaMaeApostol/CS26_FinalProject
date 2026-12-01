@@ -1,16 +1,31 @@
+using System.Configuration;
+using GarageDoor.Data.Connections;
+
 namespace Garage_Door_Services
 {
     internal static class Program
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+
+            string connectionString =
+                ConfigurationManager.ConnectionStrings["MySqlConnection"]?.ConnectionString
+                ?? throw new InvalidOperationException(
+                    "MySqlConnection was not found in App.config.");
+
+            DatabaseConnection databaseConnection =
+                new DatabaseConnection(connectionString);
+
+            if (!databaseConnection.TestConnection())
+            {
+                MessageBox.Show("Database connection failed. Check your MySQL Server and App.config.");
+                return;
+            }
+
+            MessageBox.Show("Database connected successfully!");
+
             Application.Run(new Form1());
         }
     }

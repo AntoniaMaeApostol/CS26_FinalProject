@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Garage_Door_Services", "Gar
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarageDoor.core", "..\GarageDoor.core\GarageDoor.core.csproj", "{03A82CD0-8528-4811-9CD1-C0AE6659C007}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarageDoor.Data", "..\GarageDoor.Data\GarageDoor.Data.csproj", "{3473C0F6-CF44-4BE6-9E14-D168AC12E862}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{03A82CD0-8528-4811-9CD1-C0AE6659C007}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{03A82CD0-8528-4811-9CD1-C0AE6659C007}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{03A82CD0-8528-4811-9CD1-C0AE6659C007}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3473C0F6-CF44-4BE6-9E14-D168AC12E862}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3473C0F6-CF44-4BE6-9E14-D168AC12E862}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3473C0F6-CF44-4BE6-9E14-D168AC12E862}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3473C0F6-CF44-4BE6-9E14-D168AC12E862}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
