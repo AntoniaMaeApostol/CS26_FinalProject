@@ -269,5 +269,15 @@ namespace Garage_Door_Services
         {
 
         }
+
+        private void lblFrom_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnSelectAll_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

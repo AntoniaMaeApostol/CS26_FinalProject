@@ -30,6 +30,13 @@
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
             tabMain = new TabControl();
             tabAddJob = new TabPage();
             tabAddJob_ControlTabs = new TabControl();
@@ -192,7 +199,62 @@
             tabReports = new TabPage();
             tabReports_ControlTabs = new TabControl();
             tabReoprts_Payments = new TabPage();
+            flpPayment = new FlowLayoutPanel();
+            pnlTechCard = new Panel();
+            pnlCardsTotal = new Panel();
+            flpCardButtons = new FlowLayoutPanel();
+            btnSelectAll = new Button();
+            btnDeselect = new Button();
+            btnOpenJobs = new Button();
+            btnSettleSelected = new Button();
+            btnUnsettleSelected = new Button();
+            btnSettleAll = new Button();
+            btnUnsettleAll = new Button();
+            pnlCardInfo = new Panel();
+            lnkExport = new LinkLabel();
+            lnkEmail = new LinkLabel();
+            lnkPrint = new LinkLabel();
+            lblJobCount = new Label();
+            lblPayments_Phone = new Label();
+            lblTechName = new Label();
+            pnlCardHolder = new Panel();
+            lblJobs = new Label();
+            lblLocation = new Label();
+            lblTechnicians = new Label();
+            pnlPayments = new Panel();
+            lblTechnicianHolder = new Label();
+            pnlViewOldPaymentsHolder = new Panel();
+            label7 = new Label();
+            label6 = new Label();
+            btnSearch = new Button();
+            btnClear = new Button();
+            btnExporAll = new Button();
+            btnEmaillAllCompanies = new Button();
+            btnEmailAllTech = new Button();
+            btnEmailAll = new Button();
+            txtBoxAlltechAndCompHolder = new TextBox();
+            cmbShow = new ComboBox();
+            lblReports_Payments_Show = new Label();
+            dateTimePickerTo = new DateTimePicker();
+            lblReports_Payments_To = new Label();
+            dateTimePickerFrom = new DateTimePicker();
+            lblReports_Payments_From = new Label();
+            cboPayDateRange = new ComboBox();
             tabReports_Technicians = new TabPage();
+            pnlTechnician = new Panel();
+            btnReport_Search = new Button();
+            txtTo = new Label();
+            lblFrom = new Label();
+            cboDateRange = new ComboBox();
+            dgvTechnicians = new DataGridView();
+            colTechName = new DataGridViewTextBoxColumn();
+            colClosedPct = new DataGridViewTextBoxColumn();
+            colTotalJobs = new DataGridViewTextBoxColumn();
+            colClosed = new DataGridViewTextBoxColumn();
+            colCanceled = new DataGridViewTextBoxColumn();
+            colAvgTicket = new DataGridViewTextBoxColumn();
+            colTotal = new DataGridViewTextBoxColumn();
+            panel2 = new Panel();
             tabSettings = new TabPage();
             tabSettings_ControlTabs = new TabControl();
             tabSettings_Companies = new TabPage();
@@ -205,6 +267,8 @@
             pnlUser = new Panel();
             btnLogout = new Button();
             lblUserName = new Label();
+            dateTimePickerTech_From = new DateTimePicker();
+            dateTimePickerTech_To = new DateTimePicker();
             tabMain.SuspendLayout();
             tabAddJob.SuspendLayout();
             tabAddJob_ControlTabs.SuspendLayout();
@@ -230,6 +294,18 @@
             groupBoxDateRange.SuspendLayout();
             tabReports.SuspendLayout();
             tabReports_ControlTabs.SuspendLayout();
+            tabReoprts_Payments.SuspendLayout();
+            flpPayment.SuspendLayout();
+            pnlTechCard.SuspendLayout();
+            flpCardButtons.SuspendLayout();
+            pnlCardInfo.SuspendLayout();
+            pnlCardHolder.SuspendLayout();
+            pnlPayments.SuspendLayout();
+            pnlViewOldPaymentsHolder.SuspendLayout();
+            tabReports_Technicians.SuspendLayout();
+            pnlTechnician.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvTechnicians).BeginInit();
+            panel2.SuspendLayout();
             tabSettings.SuspendLayout();
             tabSettings_ControlTabs.SuspendLayout();
             pnlUser.SuspendLayout();
@@ -1173,7 +1249,7 @@
             // 
             // tabJobs_JobList
             // 
-            tabJobs_JobList.BackColor = Color.Transparent;
+            tabJobs_JobList.BackColor = Color.FromArgb(212, 208, 200);
             tabJobs_JobList.Controls.Add(dgvJobs);
             tabJobs_JobList.Controls.Add(panel1);
             tabJobs_JobList.Location = new Point(4, 24);
@@ -1295,6 +1371,7 @@
             // 
             // tabJobs_Calendar
             // 
+            tabJobs_Calendar.BackColor = Color.FromArgb(212, 208, 200);
             tabJobs_Calendar.Controls.Add(tlpWeek);
             tabJobs_Calendar.Controls.Add(pnlCalTop);
             tabJobs_Calendar.Location = new Point(4, 24);
@@ -1303,7 +1380,6 @@
             tabJobs_Calendar.Size = new Size(1073, 840);
             tabJobs_Calendar.TabIndex = 1;
             tabJobs_Calendar.Text = "Calendar";
-            tabJobs_Calendar.UseVisualStyleBackColor = true;
             // 
             // tlpWeek
             // 
@@ -2035,6 +2111,7 @@
             // 
             // tabReports
             // 
+            tabReports.BackColor = Color.Gray;
             tabReports.Controls.Add(tabReports_ControlTabs);
             tabReports.Location = new Point(4, 24);
             tabReports.Name = "tabReports";
@@ -2042,7 +2119,6 @@
             tabReports.Size = new Size(1087, 874);
             tabReports.TabIndex = 4;
             tabReports.Text = "Reports";
-            tabReports.UseVisualStyleBackColor = true;
             // 
             // tabReports_ControlTabs
             // 
@@ -2057,23 +2133,633 @@
             // 
             // tabReoprts_Payments
             // 
+            tabReoprts_Payments.BackColor = Color.FromArgb(212, 208, 200);
+            tabReoprts_Payments.Controls.Add(flpPayment);
+            tabReoprts_Payments.Controls.Add(pnlPayments);
             tabReoprts_Payments.Location = new Point(4, 24);
             tabReoprts_Payments.Name = "tabReoprts_Payments";
             tabReoprts_Payments.Padding = new Padding(3);
             tabReoprts_Payments.Size = new Size(1073, 840);
             tabReoprts_Payments.TabIndex = 0;
             tabReoprts_Payments.Text = "Payments";
-            tabReoprts_Payments.UseVisualStyleBackColor = true;
+            // 
+            // flpPayment
+            // 
+            flpPayment.AutoScroll = true;
+            flpPayment.Controls.Add(pnlTechCard);
+            flpPayment.Dock = DockStyle.Fill;
+            flpPayment.FlowDirection = FlowDirection.TopDown;
+            flpPayment.Location = new Point(3, 274);
+            flpPayment.Name = "flpPayment";
+            flpPayment.Size = new Size(1067, 563);
+            flpPayment.TabIndex = 1;
+            flpPayment.WrapContents = false;
+            // 
+            // pnlTechCard
+            // 
+            pnlTechCard.BackColor = Color.White;
+            pnlTechCard.Controls.Add(pnlCardsTotal);
+            pnlTechCard.Controls.Add(flpCardButtons);
+            pnlTechCard.Controls.Add(pnlCardInfo);
+            pnlTechCard.Controls.Add(pnlCardHolder);
+            pnlTechCard.Location = new Point(3, 3);
+            pnlTechCard.Name = "pnlTechCard";
+            pnlTechCard.Size = new Size(1061, 364);
+            pnlTechCard.TabIndex = 0;
+            // 
+            // pnlCardsTotal
+            // 
+            pnlCardsTotal.BackColor = Color.Yellow;
+            pnlCardsTotal.Dock = DockStyle.Bottom;
+            pnlCardsTotal.Location = new Point(0, 338);
+            pnlCardsTotal.Name = "pnlCardsTotal";
+            pnlCardsTotal.Size = new Size(1061, 26);
+            pnlCardsTotal.TabIndex = 3;
+            // 
+            // flpCardButtons
+            // 
+            flpCardButtons.Controls.Add(btnSelectAll);
+            flpCardButtons.Controls.Add(btnDeselect);
+            flpCardButtons.Controls.Add(btnOpenJobs);
+            flpCardButtons.Controls.Add(btnSettleSelected);
+            flpCardButtons.Controls.Add(btnUnsettleSelected);
+            flpCardButtons.Controls.Add(btnSettleAll);
+            flpCardButtons.Controls.Add(btnUnsettleAll);
+            flpCardButtons.Dock = DockStyle.Top;
+            flpCardButtons.Location = new Point(0, 88);
+            flpCardButtons.Name = "flpCardButtons";
+            flpCardButtons.Size = new Size(1061, 42);
+            flpCardButtons.TabIndex = 2;
+            // 
+            // btnSelectAll
+            // 
+            btnSelectAll.Anchor = AnchorStyles.None;
+            btnSelectAll.Location = new Point(8, 8);
+            btnSelectAll.Margin = new Padding(8);
+            btnSelectAll.Name = "btnSelectAll";
+            btnSelectAll.Size = new Size(83, 28);
+            btnSelectAll.TabIndex = 0;
+            btnSelectAll.Text = "Select All";
+            btnSelectAll.UseVisualStyleBackColor = true;
+            btnSelectAll.Click += btnSelectAll_Click;
+            // 
+            // btnDeselect
+            // 
+            btnDeselect.Anchor = AnchorStyles.None;
+            btnDeselect.Location = new Point(107, 8);
+            btnDeselect.Margin = new Padding(8);
+            btnDeselect.Name = "btnDeselect";
+            btnDeselect.Size = new Size(83, 28);
+            btnDeselect.TabIndex = 1;
+            btnDeselect.Text = "Deselect All";
+            btnDeselect.UseVisualStyleBackColor = true;
+            // 
+            // btnOpenJobs
+            // 
+            btnOpenJobs.Anchor = AnchorStyles.None;
+            btnOpenJobs.Location = new Point(206, 8);
+            btnOpenJobs.Margin = new Padding(8);
+            btnOpenJobs.Name = "btnOpenJobs";
+            btnOpenJobs.Size = new Size(83, 28);
+            btnOpenJobs.TabIndex = 2;
+            btnOpenJobs.Text = "Open Jobs";
+            btnOpenJobs.UseVisualStyleBackColor = true;
+            // 
+            // btnSettleSelected
+            // 
+            btnSettleSelected.Anchor = AnchorStyles.None;
+            btnSettleSelected.Location = new Point(305, 8);
+            btnSettleSelected.Margin = new Padding(8);
+            btnSettleSelected.Name = "btnSettleSelected";
+            btnSettleSelected.Size = new Size(110, 28);
+            btnSettleSelected.TabIndex = 3;
+            btnSettleSelected.Text = "Settle Selected";
+            btnSettleSelected.UseVisualStyleBackColor = true;
+            // 
+            // btnUnsettleSelected
+            // 
+            btnUnsettleSelected.Anchor = AnchorStyles.None;
+            btnUnsettleSelected.Location = new Point(431, 8);
+            btnUnsettleSelected.Margin = new Padding(8);
+            btnUnsettleSelected.Name = "btnUnsettleSelected";
+            btnUnsettleSelected.Size = new Size(130, 28);
+            btnUnsettleSelected.TabIndex = 4;
+            btnUnsettleSelected.Text = "Unsettle Selected";
+            btnUnsettleSelected.UseVisualStyleBackColor = true;
+            // 
+            // btnSettleAll
+            // 
+            btnSettleAll.Anchor = AnchorStyles.None;
+            btnSettleAll.Location = new Point(577, 8);
+            btnSettleAll.Margin = new Padding(8);
+            btnSettleAll.Name = "btnSettleAll";
+            btnSettleAll.Size = new Size(83, 28);
+            btnSettleAll.TabIndex = 5;
+            btnSettleAll.Text = "Settle All";
+            btnSettleAll.UseVisualStyleBackColor = true;
+            // 
+            // btnUnsettleAll
+            // 
+            btnUnsettleAll.Anchor = AnchorStyles.None;
+            btnUnsettleAll.Location = new Point(676, 8);
+            btnUnsettleAll.Margin = new Padding(8);
+            btnUnsettleAll.Name = "btnUnsettleAll";
+            btnUnsettleAll.Size = new Size(83, 28);
+            btnUnsettleAll.TabIndex = 6;
+            btnUnsettleAll.Text = "Unsettle All";
+            btnUnsettleAll.UseVisualStyleBackColor = true;
+            // 
+            // pnlCardInfo
+            // 
+            pnlCardInfo.Controls.Add(lnkExport);
+            pnlCardInfo.Controls.Add(lnkEmail);
+            pnlCardInfo.Controls.Add(lnkPrint);
+            pnlCardInfo.Controls.Add(lblJobCount);
+            pnlCardInfo.Controls.Add(lblPayments_Phone);
+            pnlCardInfo.Controls.Add(lblTechName);
+            pnlCardInfo.Dock = DockStyle.Top;
+            pnlCardInfo.Location = new Point(0, 28);
+            pnlCardInfo.Name = "pnlCardInfo";
+            pnlCardInfo.Size = new Size(1061, 60);
+            pnlCardInfo.TabIndex = 1;
+            // 
+            // lnkExport
+            // 
+            lnkExport.AutoSize = true;
+            lnkExport.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lnkExport.Location = new Point(971, 22);
+            lnkExport.Name = "lnkExport";
+            lnkExport.Size = new Size(55, 20);
+            lnkExport.TabIndex = 5;
+            lnkExport.TabStop = true;
+            lnkExport.Text = "Export";
+            // 
+            // lnkEmail
+            // 
+            lnkEmail.AutoSize = true;
+            lnkEmail.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lnkEmail.Location = new Point(902, 22);
+            lnkEmail.Name = "lnkEmail";
+            lnkEmail.Size = new Size(47, 20);
+            lnkEmail.TabIndex = 4;
+            lnkEmail.TabStop = true;
+            lnkEmail.Text = "Email";
+            // 
+            // lnkPrint
+            // 
+            lnkPrint.AutoSize = true;
+            lnkPrint.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lnkPrint.Location = new Point(835, 22);
+            lnkPrint.Name = "lnkPrint";
+            lnkPrint.Size = new Size(43, 20);
+            lnkPrint.TabIndex = 3;
+            lnkPrint.TabStop = true;
+            lnkPrint.Text = "Print";
+            // 
+            // lblJobCount
+            // 
+            lblJobCount.AutoSize = true;
+            lblJobCount.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lblJobCount.Location = new Point(648, 21);
+            lblJobCount.Name = "lblJobCount";
+            lblJobCount.Size = new Size(18, 20);
+            lblJobCount.TabIndex = 2;
+            lblJobCount.Text = "0";
+            // 
+            // lblPayments_Phone
+            // 
+            lblPayments_Phone.AutoSize = true;
+            lblPayments_Phone.ForeColor = Color.Gray;
+            lblPayments_Phone.Location = new Point(24, 34);
+            lblPayments_Phone.Name = "lblPayments_Phone";
+            lblPayments_Phone.Size = new Size(67, 15);
+            lblPayments_Phone.TabIndex = 1;
+            lblPayments_Phone.Text = "0912345678";
+            // 
+            // lblTechName
+            // 
+            lblTechName.AutoSize = true;
+            lblTechName.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lblTechName.Location = new Point(24, 14);
+            lblTechName.Name = "lblTechName";
+            lblTechName.Size = new Size(111, 20);
+            lblTechName.TabIndex = 0;
+            lblTechName.Text = "Kristyl Panong";
+            // 
+            // pnlCardHolder
+            // 
+            pnlCardHolder.BackColor = Color.FromArgb(65, 105, 170);
+            pnlCardHolder.Controls.Add(lblJobs);
+            pnlCardHolder.Controls.Add(lblLocation);
+            pnlCardHolder.Controls.Add(lblTechnicians);
+            pnlCardHolder.Dock = DockStyle.Top;
+            pnlCardHolder.Location = new Point(0, 0);
+            pnlCardHolder.Name = "pnlCardHolder";
+            pnlCardHolder.Size = new Size(1061, 28);
+            pnlCardHolder.TabIndex = 0;
+            // 
+            // lblJobs
+            // 
+            lblJobs.AutoSize = true;
+            lblJobs.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblJobs.Location = new Point(637, 4);
+            lblJobs.Name = "lblJobs";
+            lblJobs.Size = new Size(39, 19);
+            lblJobs.TabIndex = 2;
+            lblJobs.Text = "Jobs";
+            // 
+            // lblLocation
+            // 
+            lblLocation.AutoSize = true;
+            lblLocation.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblLocation.Location = new Point(442, 4);
+            lblLocation.Name = "lblLocation";
+            lblLocation.Size = new Size(66, 19);
+            lblLocation.TabIndex = 1;
+            lblLocation.Text = "Location";
+            // 
+            // lblTechnicians
+            // 
+            lblTechnicians.AutoSize = true;
+            lblTechnicians.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblTechnicians.Location = new Point(74, 4);
+            lblTechnicians.Name = "lblTechnicians";
+            lblTechnicians.Size = new Size(84, 19);
+            lblTechnicians.TabIndex = 0;
+            lblTechnicians.Text = "Technicians";
+            // 
+            // pnlPayments
+            // 
+            pnlPayments.Controls.Add(lblTechnicianHolder);
+            pnlPayments.Controls.Add(pnlViewOldPaymentsHolder);
+            pnlPayments.Controls.Add(btnSearch);
+            pnlPayments.Controls.Add(btnClear);
+            pnlPayments.Controls.Add(btnExporAll);
+            pnlPayments.Controls.Add(btnEmaillAllCompanies);
+            pnlPayments.Controls.Add(btnEmailAllTech);
+            pnlPayments.Controls.Add(btnEmailAll);
+            pnlPayments.Controls.Add(txtBoxAlltechAndCompHolder);
+            pnlPayments.Controls.Add(cmbShow);
+            pnlPayments.Controls.Add(lblReports_Payments_Show);
+            pnlPayments.Controls.Add(dateTimePickerTo);
+            pnlPayments.Controls.Add(lblReports_Payments_To);
+            pnlPayments.Controls.Add(dateTimePickerFrom);
+            pnlPayments.Controls.Add(lblReports_Payments_From);
+            pnlPayments.Controls.Add(cboPayDateRange);
+            pnlPayments.Dock = DockStyle.Top;
+            pnlPayments.Location = new Point(3, 3);
+            pnlPayments.Name = "pnlPayments";
+            pnlPayments.Size = new Size(1067, 271);
+            pnlPayments.TabIndex = 0;
+            // 
+            // lblTechnicianHolder
+            // 
+            lblTechnicianHolder.AutoSize = true;
+            lblTechnicianHolder.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            lblTechnicianHolder.Location = new Point(482, 226);
+            lblTechnicianHolder.Name = "lblTechnicianHolder";
+            lblTechnicianHolder.Size = new Size(123, 20);
+            lblTechnicianHolder.TabIndex = 15;
+            lblTechnicianHolder.Text = "Technicians (25)";
+            lblTechnicianHolder.TextAlign = ContentAlignment.BottomCenter;
+            // 
+            // pnlViewOldPaymentsHolder
+            // 
+            pnlViewOldPaymentsHolder.BackColor = Color.White;
+            pnlViewOldPaymentsHolder.Controls.Add(label7);
+            pnlViewOldPaymentsHolder.Controls.Add(label6);
+            pnlViewOldPaymentsHolder.Location = new Point(4, 166);
+            pnlViewOldPaymentsHolder.Name = "pnlViewOldPaymentsHolder";
+            pnlViewOldPaymentsHolder.Size = new Size(1067, 43);
+            pnlViewOldPaymentsHolder.TabIndex = 1;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label7.ForeColor = SystemColors.HotTrack;
+            label7.Location = new Point(495, 11);
+            label7.Name = "label7";
+            label7.Size = new Size(147, 19);
+            label7.TabIndex = 1;
+            label7.Text = "old payments report";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label6.Location = new Point(432, 11);
+            label6.Name = "label6";
+            label6.Size = new Size(66, 19);
+            label6.TabIndex = 0;
+            label6.Text = "View the";
+            // 
+            // btnSearch
+            // 
+            btnSearch.BackColor = Color.FromArgb(65, 105, 170);
+            btnSearch.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnSearch.ForeColor = Color.White;
+            btnSearch.Location = new Point(795, 128);
+            btnSearch.Name = "btnSearch";
+            btnSearch.Size = new Size(81, 23);
+            btnSearch.TabIndex = 14;
+            btnSearch.Text = "Search";
+            btnSearch.UseVisualStyleBackColor = false;
+            // 
+            // btnClear
+            // 
+            btnClear.BackColor = Color.FromArgb(200, 50, 40);
+            btnClear.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnClear.ForeColor = Color.White;
+            btnClear.Location = new Point(703, 128);
+            btnClear.Name = "btnClear";
+            btnClear.Size = new Size(86, 23);
+            btnClear.TabIndex = 13;
+            btnClear.Text = "Clear";
+            btnClear.UseVisualStyleBackColor = false;
+            // 
+            // btnExporAll
+            // 
+            btnExporAll.BackColor = Color.White;
+            btnExporAll.FlatStyle = FlatStyle.Flat;
+            btnExporAll.Location = new Point(603, 128);
+            btnExporAll.Name = "btnExporAll";
+            btnExporAll.Size = new Size(94, 23);
+            btnExporAll.TabIndex = 12;
+            btnExporAll.Text = "Export All";
+            btnExporAll.UseVisualStyleBackColor = false;
+            // 
+            // btnEmaillAllCompanies
+            // 
+            btnEmaillAllCompanies.BackColor = Color.White;
+            btnEmaillAllCompanies.FlatStyle = FlatStyle.Flat;
+            btnEmaillAllCompanies.Location = new Point(454, 128);
+            btnEmaillAllCompanies.Name = "btnEmaillAllCompanies";
+            btnEmaillAllCompanies.Size = new Size(143, 23);
+            btnEmaillAllCompanies.TabIndex = 11;
+            btnEmaillAllCompanies.Text = "Email All Companies";
+            btnEmaillAllCompanies.UseVisualStyleBackColor = false;
+            // 
+            // btnEmailAllTech
+            // 
+            btnEmailAllTech.BackColor = Color.White;
+            btnEmailAllTech.FlatStyle = FlatStyle.Flat;
+            btnEmailAllTech.Location = new Point(296, 128);
+            btnEmailAllTech.Name = "btnEmailAllTech";
+            btnEmailAllTech.Size = new Size(152, 23);
+            btnEmailAllTech.TabIndex = 10;
+            btnEmailAllTech.Text = "Email All Technicians";
+            btnEmailAllTech.UseVisualStyleBackColor = false;
+            // 
+            // btnEmailAll
+            // 
+            btnEmailAll.BackColor = Color.White;
+            btnEmailAll.FlatStyle = FlatStyle.Flat;
+            btnEmailAll.Location = new Point(215, 128);
+            btnEmailAll.Name = "btnEmailAll";
+            btnEmailAll.Size = new Size(75, 23);
+            btnEmailAll.TabIndex = 9;
+            btnEmailAll.Text = "Email All";
+            btnEmailAll.UseVisualStyleBackColor = false;
+            // 
+            // txtBoxAlltechAndCompHolder
+            // 
+            txtBoxAlltechAndCompHolder.Location = new Point(215, 82);
+            txtBoxAlltechAndCompHolder.Multiline = true;
+            txtBoxAlltechAndCompHolder.Name = "txtBoxAlltechAndCompHolder";
+            txtBoxAlltechAndCompHolder.PlaceholderText = "All technicians and companies";
+            txtBoxAlltechAndCompHolder.Size = new Size(661, 40);
+            txtBoxAlltechAndCompHolder.TabIndex = 8;
+            // 
+            // cmbShow
+            // 
+            cmbShow.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbShow.FormattingEnabled = true;
+            cmbShow.Location = new Point(764, 53);
+            cmbShow.Name = "cmbShow";
+            cmbShow.Size = new Size(112, 23);
+            cmbShow.TabIndex = 7;
+            // 
+            // lblReports_Payments_Show
+            // 
+            lblReports_Payments_Show.AutoSize = true;
+            lblReports_Payments_Show.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblReports_Payments_Show.Location = new Point(717, 59);
+            lblReports_Payments_Show.Name = "lblReports_Payments_Show";
+            lblReports_Payments_Show.Size = new Size(41, 15);
+            lblReports_Payments_Show.TabIndex = 5;
+            lblReports_Payments_Show.Text = "Show:";
+            // 
+            // dateTimePickerTo
+            // 
+            dateTimePickerTo.Format = DateTimePickerFormat.Custom;
+            dateTimePickerTo.Location = new Point(611, 53);
+            dateTimePickerTo.Name = "dateTimePickerTo";
+            dateTimePickerTo.Size = new Size(86, 23);
+            dateTimePickerTo.TabIndex = 4;
+            // 
+            // lblReports_Payments_To
+            // 
+            lblReports_Payments_To.AutoSize = true;
+            lblReports_Payments_To.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblReports_Payments_To.Location = new Point(582, 59);
+            lblReports_Payments_To.Name = "lblReports_Payments_To";
+            lblReports_Payments_To.Size = new Size(23, 15);
+            lblReports_Payments_To.TabIndex = 3;
+            lblReports_Payments_To.Text = "To:";
+            // 
+            // dateTimePickerFrom
+            // 
+            dateTimePickerFrom.Format = DateTimePickerFormat.Custom;
+            dateTimePickerFrom.Location = new Point(478, 53);
+            dateTimePickerFrom.Name = "dateTimePickerFrom";
+            dateTimePickerFrom.Size = new Size(86, 23);
+            dateTimePickerFrom.TabIndex = 2;
+            // 
+            // lblReports_Payments_From
+            // 
+            lblReports_Payments_From.AutoSize = true;
+            lblReports_Payments_From.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblReports_Payments_From.Location = new Point(433, 59);
+            lblReports_Payments_From.Name = "lblReports_Payments_From";
+            lblReports_Payments_From.Size = new Size(39, 15);
+            lblReports_Payments_From.TabIndex = 1;
+            lblReports_Payments_From.Text = "From:";
+            // 
+            // cboPayDateRange
+            // 
+            cboPayDateRange.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboPayDateRange.FormattingEnabled = true;
+            cboPayDateRange.Location = new Point(215, 53);
+            cboPayDateRange.Name = "cboPayDateRange";
+            cboPayDateRange.Size = new Size(161, 23);
+            cboPayDateRange.TabIndex = 0;
             // 
             // tabReports_Technicians
             // 
+            tabReports_Technicians.BackColor = Color.FromArgb(212, 208, 200);
+            tabReports_Technicians.Controls.Add(pnlTechnician);
             tabReports_Technicians.Location = new Point(4, 24);
             tabReports_Technicians.Name = "tabReports_Technicians";
             tabReports_Technicians.Padding = new Padding(3);
             tabReports_Technicians.Size = new Size(1073, 840);
             tabReports_Technicians.TabIndex = 2;
             tabReports_Technicians.Text = "Technicians";
-            tabReports_Technicians.UseVisualStyleBackColor = true;
+            // 
+            // pnlTechnician
+            // 
+            pnlTechnician.Controls.Add(btnReport_Search);
+            pnlTechnician.Controls.Add(txtTo);
+            pnlTechnician.Controls.Add(lblFrom);
+            pnlTechnician.Controls.Add(cboDateRange);
+            pnlTechnician.Controls.Add(dgvTechnicians);
+            pnlTechnician.Controls.Add(panel2);
+            pnlTechnician.Dock = DockStyle.Fill;
+            pnlTechnician.Location = new Point(3, 3);
+            pnlTechnician.Name = "pnlTechnician";
+            pnlTechnician.Size = new Size(1067, 834);
+            pnlTechnician.TabIndex = 0;
+            // 
+            // btnReport_Search
+            // 
+            btnReport_Search.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnReport_Search.Location = new Point(699, 35);
+            btnReport_Search.Name = "btnReport_Search";
+            btnReport_Search.Size = new Size(75, 23);
+            btnReport_Search.TabIndex = 5;
+            btnReport_Search.Text = "Search";
+            btnReport_Search.UseVisualStyleBackColor = true;
+            // 
+            // txtTo
+            // 
+            txtTo.AutoSize = true;
+            txtTo.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            txtTo.Location = new Point(535, 38);
+            txtTo.Name = "txtTo";
+            txtTo.Size = new Size(23, 15);
+            txtTo.TabIndex = 3;
+            txtTo.Text = "To:";
+            // 
+            // lblFrom
+            // 
+            lblFrom.AutoSize = true;
+            lblFrom.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            lblFrom.Location = new Point(355, 38);
+            lblFrom.Name = "lblFrom";
+            lblFrom.Size = new Size(39, 15);
+            lblFrom.TabIndex = 1;
+            lblFrom.Text = "From:";
+            lblFrom.Click += lblFrom_Click;
+            // 
+            // cboDateRange
+            // 
+            cboDateRange.FormattingEnabled = true;
+            cboDateRange.Location = new Point(228, 35);
+            cboDateRange.Name = "cboDateRange";
+            cboDateRange.Size = new Size(121, 23);
+            cboDateRange.TabIndex = 0;
+            // 
+            // dgvTechnicians
+            // 
+            dgvTechnicians.AllowUserToAddRows = false;
+            dgvTechnicians.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(221, 221, 221);
+            dgvTechnicians.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            dgvTechnicians.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvTechnicians.BackgroundColor = Color.White;
+            dgvTechnicians.BorderStyle = BorderStyle.None;
+            dgvTechnicians.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(65, 105, 170);
+            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle4.ForeColor = Color.White;
+            dataGridViewCellStyle4.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
+            dgvTechnicians.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dgvTechnicians.ColumnHeadersHeight = 35;
+            dgvTechnicians.Columns.AddRange(new DataGridViewColumn[] { colTechName, colClosedPct, colTotalJobs, colClosed, colCanceled, colAvgTicket, colTotal });
+            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle9.BackColor = SystemColors.Window;
+            dataGridViewCellStyle9.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle9.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle9.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle9.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
+            dgvTechnicians.DefaultCellStyle = dataGridViewCellStyle9;
+            dgvTechnicians.Dock = DockStyle.Fill;
+            dgvTechnicians.EnableHeadersVisualStyles = false;
+            dgvTechnicians.Location = new Point(0, 100);
+            dgvTechnicians.Name = "dgvTechnicians";
+            dgvTechnicians.ReadOnly = true;
+            dgvTechnicians.RowHeadersVisible = false;
+            dgvTechnicians.RowTemplate.Height = 46;
+            dgvTechnicians.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvTechnicians.Size = new Size(1067, 734);
+            dgvTechnicians.TabIndex = 6;
+            // 
+            // colTechName
+            // 
+            colTechName.HeaderText = "Technician";
+            colTechName.Name = "colTechName";
+            colTechName.ReadOnly = true;
+            // 
+            // colClosedPct
+            // 
+            colClosedPct.HeaderText = "Closed %";
+            colClosedPct.Name = "colClosedPct";
+            colClosedPct.ReadOnly = true;
+            // 
+            // colTotalJobs
+            // 
+            colTotalJobs.HeaderText = "Total Jobs";
+            colTotalJobs.Name = "colTotalJobs";
+            colTotalJobs.ReadOnly = true;
+            // 
+            // colClosed
+            // 
+            dataGridViewCellStyle5.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle5.ForeColor = Color.Green;
+            colClosed.DefaultCellStyle = dataGridViewCellStyle5;
+            colClosed.HeaderText = "Closed";
+            colClosed.Name = "colClosed";
+            colClosed.ReadOnly = true;
+            // 
+            // colCanceled
+            // 
+            dataGridViewCellStyle6.ForeColor = Color.FromArgb(170, 30, 30);
+            colCanceled.DefaultCellStyle = dataGridViewCellStyle6;
+            colCanceled.HeaderText = "Canceled";
+            colCanceled.Name = "colCanceled";
+            colCanceled.ReadOnly = true;
+            // 
+            // colAvgTicket
+            // 
+            dataGridViewCellStyle7.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle7.ForeColor = Color.Green;
+            colAvgTicket.DefaultCellStyle = dataGridViewCellStyle7;
+            colAvgTicket.HeaderText = "Avg. Ticket";
+            colAvgTicket.Name = "colAvgTicket";
+            colAvgTicket.ReadOnly = true;
+            // 
+            // colTotal
+            // 
+            dataGridViewCellStyle8.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle8.ForeColor = Color.Green;
+            colTotal.DefaultCellStyle = dataGridViewCellStyle8;
+            colTotal.HeaderText = "Total";
+            colTotal.Name = "colTotal";
+            colTotal.ReadOnly = true;
+            // 
+            // panel2
+            // 
+            panel2.Controls.Add(dateTimePickerTech_To);
+            panel2.Controls.Add(dateTimePickerTech_From);
+            panel2.Dock = DockStyle.Top;
+            panel2.Location = new Point(0, 0);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(1067, 100);
+            panel2.TabIndex = 8;
             // 
             // tabSettings
             // 
@@ -2204,6 +2890,22 @@
             lblUserName.TabIndex = 0;
             lblUserName.Text = "Name";
             // 
+            // dateTimePickerTech_From
+            // 
+            dateTimePickerTech_From.Format = DateTimePickerFormat.Custom;
+            dateTimePickerTech_From.Location = new Point(400, 35);
+            dateTimePickerTech_From.Name = "dateTimePickerTech_From";
+            dateTimePickerTech_From.Size = new Size(129, 23);
+            dateTimePickerTech_From.TabIndex = 3;
+            // 
+            // dateTimePickerTech_To
+            // 
+            dateTimePickerTech_To.Format = DateTimePickerFormat.Custom;
+            dateTimePickerTech_To.Location = new Point(564, 34);
+            dateTimePickerTech_To.Name = "dateTimePickerTech_To";
+            dateTimePickerTech_To.Size = new Size(129, 23);
+            dateTimePickerTech_To.TabIndex = 4;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -2248,6 +2950,23 @@
             groupBoxDateRange.PerformLayout();
             tabReports.ResumeLayout(false);
             tabReports_ControlTabs.ResumeLayout(false);
+            tabReoprts_Payments.ResumeLayout(false);
+            flpPayment.ResumeLayout(false);
+            pnlTechCard.ResumeLayout(false);
+            flpCardButtons.ResumeLayout(false);
+            pnlCardInfo.ResumeLayout(false);
+            pnlCardInfo.PerformLayout();
+            pnlCardHolder.ResumeLayout(false);
+            pnlCardHolder.PerformLayout();
+            pnlPayments.ResumeLayout(false);
+            pnlPayments.PerformLayout();
+            pnlViewOldPaymentsHolder.ResumeLayout(false);
+            pnlViewOldPaymentsHolder.PerformLayout();
+            tabReports_Technicians.ResumeLayout(false);
+            pnlTechnician.ResumeLayout(false);
+            pnlTechnician.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvTechnicians).EndInit();
+            panel2.ResumeLayout(false);
             tabSettings.ResumeLayout(false);
             tabSettings_ControlTabs.ResumeLayout(false);
             pnlUser.ResumeLayout(false);
@@ -2283,9 +3002,9 @@
         private Panel pnlUser;
         private Label lblUserName;
         private Button btnLogout;
-        private Button button3;
+        private Button btnExporAll;
         private ComboBox comboBox4;
-        private Button button5;
+        private Button btnSearch;
         private TabPage tabAddJob_Job;
         private ListBox lstAddressSuggestions;
         private PictureBox pictureBox1;
@@ -2435,5 +3154,60 @@
         private ComboBox comboBoxSearch_Show;
         private ComboBox comboBoxSearch_Status;
         private Button btnSearch_Search;
+        private Panel pnlTechnician;
+        private Label lblFrom;
+        private ComboBox cboDateRange;
+        private Button btnReport_Search;
+        private Label txtTo;
+        private DataGridView dgvTechnicians;
+        private DataGridViewTextBoxColumn colTechName;
+        private DataGridViewTextBoxColumn colClosedPct;
+        private DataGridViewTextBoxColumn colTotalJobs;
+        private DataGridViewTextBoxColumn colClosed;
+        private DataGridViewTextBoxColumn colCanceled;
+        private DataGridViewTextBoxColumn colAvgTicket;
+        private DataGridViewTextBoxColumn colTotal;
+        private Panel panel2;
+        private Panel pnlPayments;
+        private Label lblReports_Payments_From;
+        private ComboBox cboPayDateRange;
+        private DateTimePicker dateTimePickerFrom;
+        private Label lblReports_Payments_Show;
+        private DateTimePicker dateTimePickerTo;
+        private Label lblReports_Payments_To;
+        private Button btnEmailAllTech;
+        private Button btnEmailAll;
+        private TextBox txtBoxAlltechAndCompHolder;
+        private ComboBox cmbShow;
+        private Button btnClear;
+        private Button btnEmaillAllCompanies;
+        private Panel pnlViewOldPaymentsHolder;
+        private Label label7;
+        private Label label6;
+        private Label lblTechnicianHolder;
+        private FlowLayoutPanel flpPayment;
+        private Panel pnlTechCard;
+        private Panel pnlCardHolder;
+        private Label lblLocation;
+        private Label lblTechnicians;
+        private Panel pnlCardInfo;
+        private Label lblJobCount;
+        private Label lblPayments_Phone;
+        private Label lblTechName;
+        private Label lblJobs;
+        private FlowLayoutPanel flpCardButtons;
+        private Button btnSelectAll;
+        private LinkLabel lnkExport;
+        private LinkLabel lnkEmail;
+        private LinkLabel lnkPrint;
+        private Button btnDeselect;
+        private Button btnOpenJobs;
+        private Button btnSettleSelected;
+        private Button btnUnsettleSelected;
+        private Button btnSettleAll;
+        private Button btnUnsettleAll;
+        private Panel pnlCardsTotal;
+        private DateTimePicker dateTimePickerTech_To;
+        private DateTimePicker dateTimePickerTech_From;
     }
 }
