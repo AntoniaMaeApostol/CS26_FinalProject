@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GarageDoor.core/1.0.0": {
+        "runtime": {
+          "GarageDoor.core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GarageDoor.core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

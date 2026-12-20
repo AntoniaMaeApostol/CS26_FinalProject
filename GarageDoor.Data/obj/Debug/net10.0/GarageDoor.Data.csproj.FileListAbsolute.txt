@@ -1,0 +1,17 @@
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Data.deps.json
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Data.dll
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Data.pdb
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Business.dll
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Domain.dll
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Business.pdb
+C:\Users\USER\source\repos\GarageDoor.Data\bin\Debug\net10.0\GarageDoor.Domain.pdb
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.AssemblyInfo.cs
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDo.D2129CDC.Up2Date
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.dll
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\refint\GarageDoor.Data.dll
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\GarageDoor.Data.pdb
+C:\Users\USER\source\repos\GarageDoor.Data\obj\Debug\net10.0\ref\GarageDoor.Data.dll
