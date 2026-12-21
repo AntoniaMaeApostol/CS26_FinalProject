@@ -92,6 +92,7 @@
             btnLogIn.TabIndex = 5;
             btnLogIn.Text = "LOGIN";
             btnLogIn.UseVisualStyleBackColor = false;
+            btnLogIn.Click += btnLogIn_Click;
             // 
             // LoginForm
             // 

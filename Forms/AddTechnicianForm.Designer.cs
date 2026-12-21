@@ -43,6 +43,10 @@
             chkExchange = new CheckBox();
             btnSave = new Button();
             btnCancel = new Button();
+            lblTechUsername = new Label();
+            lblTechPassword = new Label();
+            txtTechUsername = new TextBox();
+            txtTechPassword = new TextBox();
             SuspendLayout();
             // 
             // lblName
@@ -145,6 +149,7 @@
             btnPickColor.TabIndex = 11;
             btnPickColor.Text = "Pick";
             btnPickColor.UseVisualStyleBackColor = true;
+            btnPickColor.Click += btnPickColor_Click;
             // 
             // chkExchange
             // 
@@ -161,24 +166,58 @@
             btnSave.BackColor = Color.FromArgb(63, 106, 174);
             btnSave.FlatStyle = FlatStyle.Flat;
             btnSave.ForeColor = Color.White;
-            btnSave.Location = new Point(236, 365);
+            btnSave.Location = new Point(213, 451);
             btnSave.Name = "btnSave";
             btnSave.Size = new Size(75, 23);
             btnSave.TabIndex = 13;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = false;
+            btnSave.Click += btnSave_Click;
             // 
             // btnCancel
             // 
             btnCancel.BackColor = Color.White;
             btnCancel.DialogResult = DialogResult.Cancel;
             btnCancel.FlatStyle = FlatStyle.Flat;
-            btnCancel.Location = new Point(317, 365);
+            btnCancel.Location = new Point(307, 451);
             btnCancel.Name = "btnCancel";
             btnCancel.Size = new Size(75, 23);
             btnCancel.TabIndex = 14;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = false;
+            btnCancel.Click += btnCancel_Click;
+            // 
+            // lblTechUsername
+            // 
+            lblTechUsername.AutoSize = true;
+            lblTechUsername.Location = new Point(30, 373);
+            lblTechUsername.Name = "lblTechUsername";
+            lblTechUsername.Size = new Size(60, 15);
+            lblTechUsername.TabIndex = 15;
+            lblTechUsername.Text = "Username";
+            // 
+            // lblTechPassword
+            // 
+            lblTechPassword.AutoSize = true;
+            lblTechPassword.Location = new Point(30, 403);
+            lblTechPassword.Name = "lblTechPassword";
+            lblTechPassword.Size = new Size(57, 15);
+            lblTechPassword.TabIndex = 16;
+            lblTechPassword.Text = "Password";
+            // 
+            // txtTechUsername
+            // 
+            txtTechUsername.Location = new Point(140, 365);
+            txtTechUsername.Name = "txtTechUsername";
+            txtTechUsername.Size = new Size(220, 23);
+            txtTechUsername.TabIndex = 17;
+            // 
+            // txtTechPassword
+            // 
+            txtTechPassword.Location = new Point(140, 394);
+            txtTechPassword.Name = "txtTechPassword";
+            txtTechPassword.Size = new Size(220, 23);
+            txtTechPassword.TabIndex = 18;
             // 
             // AddTechnicianForm
             // 
@@ -187,7 +226,11 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(213, 207, 199);
             CancelButton = btnCancel;
-            ClientSize = new Size(404, 401);
+            ClientSize = new Size(404, 528);
+            Controls.Add(txtTechPassword);
+            Controls.Add(txtTechUsername);
+            Controls.Add(lblTechPassword);
+            Controls.Add(lblTechUsername);
             Controls.Add(btnCancel);
             Controls.Add(btnSave);
             Controls.Add(chkExchange);
@@ -229,5 +272,9 @@
         private CheckBox chkExchange;
         private Button btnSave;
         private Button btnCancel;
+        private Label lblTechUsername;
+        private Label lblTechPassword;
+        private TextBox txtTechUsername;
+        private TextBox txtTechPassword;
     }
 }
