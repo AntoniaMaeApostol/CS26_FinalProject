@@ -248,41 +248,5 @@ namespace Garage_Door_Services
             lstAddressSuggestions.Visible = false;
         }
 
-
-
-        private void label22_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnNext_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void groupBox2_Enter(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblName_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblFrom_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnSelectAll_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label5_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }
