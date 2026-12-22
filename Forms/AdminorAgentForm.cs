@@ -30,7 +30,7 @@ namespace Garage_Door_Services
             InitJobTab();
             InitMessagesTab();
             InitJobsTab();
-            InitSettingsJobsTab();
+            InitSearchTab();
 
             if (isAdmin)
             {
@@ -167,5 +167,8 @@ namespace Garage_Door_Services
         {
 
         }
+
+
+       
     }
 }

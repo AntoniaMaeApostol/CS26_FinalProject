@@ -7,7 +7,7 @@ using GarageDoor.Business.Security;
 using System.Collections.Generic;
 using System.Text;
 
-namespace GarageDoor.Business.Managers 
+namespace GarageDoor.Business.Managers
 {
     public class JobManager
     {
@@ -141,6 +141,102 @@ namespace GarageDoor.Business.Managers
             return _repo.GetRequired(jobId).GetActivityHistory();
         }
 
+        // ================= the Search tab =================
+        // All filters are applied together. Newest first, by the date type that was searched.
+        public IReadOnlyList<Job> FindJobs(int actingUserId, JobSearchCriteria criteria)
+        {
+            _auth.Require(actingUserId, Authorizer.Staff);
+            Guard.NotNull(criteria, nameof(criteria));
+
+            DateTime? from = criteria.From?.Date;
+            DateTime? to = criteria.To?.Date;
+            if (from.HasValue && to.HasValue && from.Value > to.Value)
+                throw new ArgumentException("The From date cannot be later than the To date.");
+
+            return _repo.GetAll()
+                .Where(j => Matches(j, criteria, from, to))
+                .OrderByDescending(j => SortDate(j, criteria.DateType))
+                .ThenByDescending(j => j.JobId)
+                .ToList();
+        }
+
+        private static bool Matches(Job j, JobSearchCriteria c, DateTime? from, DateTime? to)
+        {
+            Customer cu = j.Customer;
+
+            if (c.JobId.HasValue && j.JobId != c.JobId.Value) return false;
+            if (c.TechnicianId.HasValue && j.AssignedTech?.UserId != c.TechnicianId.Value) return false;
+            if (c.Status.HasValue && j.JobStatus != c.Status.Value) return false;
+            if (!ShowMatches(j, c.Show)) return false;
+
+            if (!PhoneHas(cu.PhoneNumber, c.Phone) && !PhoneHas(cu.Phone2, c.Phone)) return false;
+            if (!Has(j.CompanyName, c.Company)) return false;
+            if (!Has(cu.CustomerName, c.CustomerName)) return false;
+            if (!Has(cu.Address, c.Address)) return false;
+            if (!Has(cu.City, c.City)) return false;
+            if (!Has(cu.ZipCode, c.Zip)) return false;
+            if (!Has(cu.Email, c.Email)) return false;
+
+            if (!string.IsNullOrWhiteSpace(c.Item) && !Has(j.JobDescription.ToString(), c.Item) && !Has(j.JobNotes, c.Item))
+                return false;
+
+            return DateMatches(j, c.DateType, from, to);
+        }
+
+        private static bool ShowMatches(Job j, JobShowFilter show) => show switch
+        {
+            JobShowFilter.OpenJobs => j.JobStatus != JobStatus.Closed && j.JobStatus != JobStatus.Cancelled,
+            JobShowFilter.CompletedJobs => j.JobStatus == JobStatus.Closed,
+            JobShowFilter.CancelledJobs => j.JobStatus == JobStatus.Cancelled,
+            JobShowFilter.WithAppointment => j.Appointments.Any(a => !a.IsCancelled),
+            JobShowFilter.WithoutAppointment => !j.Appointments.Any(a => !a.IsCancelled),
+            JobShowFilter.NoTechnician => j.AssignedTech is null,
+            JobShowFilter.BalanceDue => j.JobStatus != JobStatus.Cancelled && j.Billing.Balance > 0,
+            _ => true
+        };
+
+        // the From / To range is applied to ONE kind of date: the one chosen in the dropdown
+        private static bool DateMatches(Job j, JobSearchDateType type, DateTime? from, DateTime? to)
+        {
+            if (!from.HasValue && !to.HasValue) return true;
+
+            if (type == JobSearchDateType.AppointmentDate)      // real appointment records, cancelled ones ignored
+                return j.Appointments.Any(a => !a.IsCancelled && InRange(a.AppointmentDate, from, to));
+
+            DateTime value = type switch
+            {
+                JobSearchDateType.DateCreated => j.Audit.CreatedAt,
+                JobSearchDateType.LastUpdated => j.Audit.LastUpdatedAt,
+                _ => j.JobDate
+            };
+            return InRange(value, from, to);
+        }
+
+        private static bool InRange(DateTime value, DateTime? from, DateTime? to) =>
+            (!from.HasValue || value.Date >= from.Value) && (!to.HasValue || value.Date <= to.Value);
+
+        private static DateTime SortDate(Job j, JobSearchDateType type) => type switch
+        {
+            JobSearchDateType.AppointmentDate => j.Appointments.LastOrDefault(a => !a.IsCancelled)?.AppointmentDate ?? DateTime.MinValue,
+            JobSearchDateType.DateCreated => j.Audit.CreatedAt,
+            JobSearchDateType.LastUpdated => j.Audit.LastUpdatedAt,
+            _ => j.JobDate
+        };
+
+        // partial, case-insensitive text match; an empty search text matches everything
+        private static bool Has(string? value, string? term) =>
+            string.IsNullOrWhiteSpace(term) || (value ?? string.Empty).Contains(term.Trim(), StringComparison.OrdinalIgnoreCase);
+
+        // phones also match on the digits alone, so "0917 123" finds "0917-123-4567"
+        private static bool PhoneHas(string? stored, string? term)
+        {
+            if (string.IsNullOrWhiteSpace(term)) return true;
+            if (Has(stored, term)) return true;
+
+            string digits = new string(term.Where(char.IsDigit).ToArray());
+            return digits.Length > 0 && new string((stored ?? string.Empty).Where(char.IsDigit).ToArray()).Contains(digits);
+        }
+
         private void Assign(Job job, int technicianId, User actor)
         {
             Technician tech = _users.GetRequiredTechnician(technicianId);
@@ -157,4 +253,4 @@ namespace GarageDoor.Business.Managers
         }
     }
     }
-
+}
