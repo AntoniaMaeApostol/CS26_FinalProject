@@ -252,5 +252,5 @@ namespace GarageDoor.Business.Managers
             _repo.Delete(job);
         }
     }
-    }
+    
 }

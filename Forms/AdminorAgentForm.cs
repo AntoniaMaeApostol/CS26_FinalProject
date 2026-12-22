@@ -30,6 +30,7 @@ namespace Garage_Door_Services
             InitJobTab();
             InitMessagesTab();
             InitJobsTab();
+            InitSettingsJobsTab();
             InitSearchTab();
 
             if (isAdmin)
@@ -165,12 +166,13 @@ namespace Garage_Door_Services
 
         private void tlpTechnicians_Paint(object sender, PaintEventArgs e)
         {
+
+        }
         private void pnlPayments_Paint(object sender, PaintEventArgs e)
         {
 
         }
 
 
-        }
     }
 }
