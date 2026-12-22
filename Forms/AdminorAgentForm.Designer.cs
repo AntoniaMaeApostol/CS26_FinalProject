@@ -28,18 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle13 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle14 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle19 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle15 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle16 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle17 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle18 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle20 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle21 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle22 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle23 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle24 = new DataGridViewCellStyle();
             tabMain = new TabControl();
             tabAddJob = new TabPage();
             tabAddJob_ControlTabs = new TabControl();
@@ -2224,30 +2224,30 @@
             // 
             dgvTechnicians.AllowUserToAddRows = false;
             dgvTechnicians.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(221, 221, 221);
-            dgvTechnicians.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle13.BackColor = Color.FromArgb(221, 221, 221);
+            dgvTechnicians.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle13;
             dgvTechnicians.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvTechnicians.BackgroundColor = Color.White;
             dgvTechnicians.BorderStyle = BorderStyle.None;
             dgvTechnicians.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(65, 105, 170);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvTechnicians.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle14.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle14.BackColor = Color.FromArgb(65, 105, 170);
+            dataGridViewCellStyle14.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle14.ForeColor = Color.White;
+            dataGridViewCellStyle14.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle14.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle14.WrapMode = DataGridViewTriState.True;
+            dgvTechnicians.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle14;
             dgvTechnicians.ColumnHeadersHeight = 35;
             dgvTechnicians.Columns.AddRange(new DataGridViewColumn[] { colTechName, colClosedPct, colTotalJobs, colClosed, colCanceled, colAvgTicket, colTotal });
-            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle7.BackColor = SystemColors.Window;
-            dataGridViewCellStyle7.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle7.ForeColor = SystemColors.ControlText;
-            dataGridViewCellStyle7.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle7.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle7.WrapMode = DataGridViewTriState.True;
-            dgvTechnicians.DefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle19.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle19.BackColor = SystemColors.Window;
+            dataGridViewCellStyle19.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle19.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle19.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle19.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle19.WrapMode = DataGridViewTriState.True;
+            dgvTechnicians.DefaultCellStyle = dataGridViewCellStyle19;
             dgvTechnicians.Dock = DockStyle.Fill;
             dgvTechnicians.EnableHeadersVisualStyles = false;
             dgvTechnicians.Location = new Point(0, 100);
@@ -2279,35 +2279,35 @@
             // 
             // colClosed
             // 
-            dataGridViewCellStyle3.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle3.ForeColor = Color.Green;
-            colClosed.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle15.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle15.ForeColor = Color.Green;
+            colClosed.DefaultCellStyle = dataGridViewCellStyle15;
             colClosed.HeaderText = "Closed";
             colClosed.Name = "colClosed";
             colClosed.ReadOnly = true;
             // 
             // colCanceled
             // 
-            dataGridViewCellStyle4.ForeColor = Color.FromArgb(170, 30, 30);
-            colCanceled.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle16.ForeColor = Color.FromArgb(170, 30, 30);
+            colCanceled.DefaultCellStyle = dataGridViewCellStyle16;
             colCanceled.HeaderText = "Canceled";
             colCanceled.Name = "colCanceled";
             colCanceled.ReadOnly = true;
             // 
             // colAvgTicket
             // 
-            dataGridViewCellStyle5.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle5.ForeColor = Color.Green;
-            colAvgTicket.DefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle17.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle17.ForeColor = Color.Green;
+            colAvgTicket.DefaultCellStyle = dataGridViewCellStyle17;
             colAvgTicket.HeaderText = "Avg. Ticket";
             colAvgTicket.Name = "colAvgTicket";
             colAvgTicket.ReadOnly = true;
             // 
             // colTotal
             // 
-            dataGridViewCellStyle6.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle6.ForeColor = Color.Green;
-            colTotal.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle18.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle18.ForeColor = Color.Green;
+            colTotal.DefaultCellStyle = dataGridViewCellStyle18;
             colTotal.HeaderText = "Total";
             colTotal.Name = "colTotal";
             colTotal.ReadOnly = true;
@@ -2560,12 +2560,12 @@
             tlpTechnicians.Controls.Add(lblSettings_Technician_Phone, 2, 0);
             tlpTechnicians.Controls.Add(lblSettings_Technician_Location, 1, 0);
             tlpTechnicians.Controls.Add(cboTechFilter, 5, 0);
-            tlpTechnicians.Location = new Point(0, 50);
+            tlpTechnicians.Location = new Point(0, 67);
             tlpTechnicians.Name = "tlpTechnicians";
             tlpTechnicians.RowCount = 1;
             tlpTechnicians.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
             tlpTechnicians.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
-            tlpTechnicians.Size = new Size(1069, 113);
+            tlpTechnicians.Size = new Size(1069, 712);
             tlpTechnicians.TabIndex = 3;
             // 
             // lblSettings_Technician_Exhange
@@ -2576,7 +2576,7 @@
             lblSettings_Technician_Exhange.ForeColor = Color.White;
             lblSettings_Technician_Exhange.Location = new Point(818, 0);
             lblSettings_Technician_Exhange.Name = "lblSettings_Technician_Exhange";
-            lblSettings_Technician_Exhange.Size = new Size(94, 113);
+            lblSettings_Technician_Exhange.Size = new Size(94, 712);
             lblSettings_Technician_Exhange.TabIndex = 9;
             lblSettings_Technician_Exhange.Text = "Exchange";
             lblSettings_Technician_Exhange.TextAlign = ContentAlignment.MiddleCenter;
@@ -2589,7 +2589,7 @@
             lblSettings_Technician_Email.ForeColor = Color.White;
             lblSettings_Technician_Email.Location = new Point(542, 0);
             lblSettings_Technician_Email.Name = "lblSettings_Technician_Email";
-            lblSettings_Technician_Email.Size = new Size(270, 113);
+            lblSettings_Technician_Email.Size = new Size(270, 712);
             lblSettings_Technician_Email.TabIndex = 8;
             lblSettings_Technician_Email.Text = "Email";
             lblSettings_Technician_Email.TextAlign = ContentAlignment.MiddleCenter;
@@ -2602,7 +2602,7 @@
             lblSettings_Technician_Phone.ForeColor = Color.White;
             lblSettings_Technician_Phone.Location = new Point(379, 0);
             lblSettings_Technician_Phone.Name = "lblSettings_Technician_Phone";
-            lblSettings_Technician_Phone.Size = new Size(157, 113);
+            lblSettings_Technician_Phone.Size = new Size(157, 712);
             lblSettings_Technician_Phone.TabIndex = 7;
             lblSettings_Technician_Phone.Text = "Phone";
             lblSettings_Technician_Phone.TextAlign = ContentAlignment.MiddleCenter;
@@ -2615,7 +2615,7 @@
             lblSettings_Technician_Location.ForeColor = Color.White;
             lblSettings_Technician_Location.Location = new Point(229, 0);
             lblSettings_Technician_Location.Name = "lblSettings_Technician_Location";
-            lblSettings_Technician_Location.Size = new Size(144, 113);
+            lblSettings_Technician_Location.Size = new Size(144, 712);
             lblSettings_Technician_Location.TabIndex = 1;
             lblSettings_Technician_Location.Text = "Location";
             lblSettings_Technician_Location.TextAlign = ContentAlignment.MiddleCenter;
@@ -2648,19 +2648,20 @@
             lblSettings_Tehcnicians.Font = new Font("Verdana", 16F, FontStyle.Bold);
             lblSettings_Tehcnicians.Location = new Point(0, 0);
             lblSettings_Tehcnicians.Name = "lblSettings_Tehcnicians";
-            lblSettings_Tehcnicians.Size = new Size(0, 50);
+            lblSettings_Tehcnicians.Size = new Size(1067, 50);
             lblSettings_Tehcnicians.TabIndex = 0;
-            lblSettings_Tehcnicians.Text = "Technicians (40)";
+            lblSettings_Tehcnicians.Text = "Technicians ";
             lblSettings_Tehcnicians.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // flpTechnicians
             // 
             flpTechnicians.AutoScroll = true;
+            flpTechnicians.AutoSize = true;
             flpTechnicians.Dock = DockStyle.Right;
             flpTechnicians.FlowDirection = FlowDirection.TopDown;
-            flpTechnicians.Location = new Point(0, 0);
+            flpTechnicians.Location = new Point(1067, 0);
             flpTechnicians.Name = "flpTechnicians";
-            flpTechnicians.Size = new Size(1067, 813);
+            flpTechnicians.Size = new Size(0, 813);
             flpTechnicians.TabIndex = 4;
             flpTechnicians.WrapContents = false;
             // 
@@ -2719,14 +2720,14 @@
             dataGridView2.AllowUserToAddRows = false;
             dataGridView2.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView2.BackgroundColor = Color.White;
-            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle8.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle8.ForeColor = Color.White;
-            dataGridViewCellStyle8.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.True;
-            dataGridView2.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle20.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle20.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle20.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle20.ForeColor = Color.White;
+            dataGridViewCellStyle20.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle20.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle20.WrapMode = DataGridViewTriState.True;
+            dataGridView2.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle20;
             dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView2.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
             dataGridView2.Dock = DockStyle.Fill;
@@ -2790,14 +2791,14 @@
             dataGridView1.AllowUserToAddRows = false;
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.BackgroundColor = Color.White;
-            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle9.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle9.ForeColor = Color.White;
-            dataGridViewCellStyle9.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle9.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle9;
+            dataGridViewCellStyle21.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle21.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle21.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle21.ForeColor = Color.White;
+            dataGridViewCellStyle21.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle21.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle21.WrapMode = DataGridViewTriState.True;
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle21;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2 });
             dataGridView1.Dock = DockStyle.Fill;
@@ -2861,14 +2862,14 @@
             dgvStatuses.AllowUserToAddRows = false;
             dgvStatuses.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvStatuses.BackgroundColor = Color.White;
-            dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle10.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle10.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle10.ForeColor = Color.White;
-            dataGridViewCellStyle10.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle10.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle10.WrapMode = DataGridViewTriState.True;
-            dgvStatuses.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle22.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle22.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle22.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle22.ForeColor = Color.White;
+            dataGridViewCellStyle22.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle22.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle22.WrapMode = DataGridViewTriState.True;
+            dgvStatuses.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle22;
             dgvStatuses.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvStatuses.Columns.AddRange(new DataGridViewColumn[] { colStatus, colActions });
             dgvStatuses.Dock = DockStyle.Fill;
@@ -3136,14 +3137,14 @@
             dgvLogs.AllowUserToAddRows = false;
             dgvLogs.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvLogs.BackgroundColor = Color.White;
-            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle11.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle11.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle11.ForeColor = Color.White;
-            dataGridViewCellStyle11.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle11.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.True;
-            dgvLogs.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle23.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle23.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle23.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle23.ForeColor = Color.White;
+            dataGridViewCellStyle23.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle23.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle23.WrapMode = DataGridViewTriState.True;
+            dgvLogs.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle23;
             dgvLogs.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvLogs.Columns.AddRange(new DataGridViewColumn[] { colDateTime, colAction, colSettings_System_Description, colPerfromedBy, colJobId, colPrevious, colNew });
             dgvLogs.Dock = DockStyle.Fill;
@@ -3341,14 +3342,14 @@
             dgvReport.AllowUserToAddRows = false;
             dgvReport.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvReport.BackgroundColor = Color.White;
-            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle12.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle12.ForeColor = Color.White;
-            dataGridViewCellStyle12.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle12.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.True;
-            dgvReport.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle24.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle24.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle24.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle24.ForeColor = Color.White;
+            dataGridViewCellStyle24.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle24.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle24.WrapMode = DataGridViewTriState.True;
+            dgvReport.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle24;
             dgvReport.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvReport.Dock = DockStyle.Fill;
             dgvReport.EnableHeadersVisualStyles = false;
@@ -3466,6 +3467,7 @@
             tlpHeader.PerformLayout();
             tabSettings_Technicians.ResumeLayout(false);
             pnlSettings_Technician.ResumeLayout(false);
+            pnlSettings_Technician.PerformLayout();
             tlpTechnicians.ResumeLayout(false);
             tabSettings_Jobs.ResumeLayout(false);
             panel3.ResumeLayout(false);
