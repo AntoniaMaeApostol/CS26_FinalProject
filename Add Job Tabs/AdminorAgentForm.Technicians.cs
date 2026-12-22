@@ -55,7 +55,6 @@ namespace Garage_Door_Services
                         new RowStyle(SizeType.Absolute, 40F));
                 }
 
-                // Headers
                 string[] headers =
                 {
             "Technician",
@@ -72,7 +71,6 @@ namespace Garage_Door_Services
                         0);
                 }
 
-                // Technician information
                 int rowIndex = 1;
 
                 foreach (var tech in technicians)
