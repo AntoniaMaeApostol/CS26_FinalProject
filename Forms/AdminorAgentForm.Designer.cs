@@ -28,18 +28,18 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle25 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle26 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle31 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle27 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle28 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle29 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle30 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle32 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle33 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle34 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle35 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle36 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
             tabMain = new TabControl();
             tabAddJob = new TabPage();
             tabAddJob_ControlTabs = new TabControl();
@@ -127,16 +127,19 @@
             flowLayoutPanel7 = new FlowLayoutPanel();
             flpMessages = new FlowLayoutPanel();
             tabSearch = new TabPage();
-            btnSearch_Search = new Button();
+            dgvSearch = new DataGridView();
             groupBoxJobAndCostumer = new GroupBox();
-            txtBoxSearch_PostalZip = new TextBox();
+            lblSearchCount = new Label();
+            btnSearchClear = new Button();
+            txtSearchZip = new TextBox();
+            btnSearch_Search = new Button();
             comboBoxSearch_Show = new ComboBox();
             comboBoxSearch_Status = new ComboBox();
-            txtBoxSearch_Item = new TextBox();
-            txtBoxSearch_Email = new TextBox();
-            txtBoxSearch_City = new TextBox();
-            txtBoxSearch_Address = new TextBox();
-            txtBoxSearch_Name = new TextBox();
+            txtSearchItem = new TextBox();
+            txtSearchEmail = new TextBox();
+            txtSearchCity = new TextBox();
+            txtSearchAddress = new TextBox();
+            txtSearchName = new TextBox();
             lblShow = new Label();
             lblSearch_Status = new Label();
             lblTech = new Label();
@@ -146,17 +149,17 @@
             lblSearch_City = new Label();
             lblSearch_Addresss = new Label();
             lblName = new Label();
-            txtBoxCompanyName = new TextBox();
+            txtSearchCompany = new TextBox();
             lblComapnyName = new Label();
-            txtBoxPhone = new TextBox();
+            txtSearchPhone = new TextBox();
             lblPhone = new Label();
-            txtBoxJobID = new TextBox();
+            txtSearchJobId = new TextBox();
             comboBoxSearch_Tech = new ComboBox();
             lblJobID = new Label();
             groupBoxDateRange = new GroupBox();
-            txtBoxToDateRange = new TextBox();
-            txtBoxFromDateRange = new TextBox();
-            comboBoxJobDate = new ComboBox();
+            cboSearchDateType = new ComboBox();
+            dtpSearchTo = new DateTimePicker();
+            dtpSearchFrom = new DateTimePicker();
             label3 = new Label();
             label4 = new Label();
             tabReports = new TabPage();
@@ -328,6 +331,7 @@
             tabMessages.SuspendLayout();
             flowLayoutPanel7.SuspendLayout();
             tabSearch.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvSearch).BeginInit();
             groupBoxJobAndCostumer.SuspendLayout();
             groupBoxDateRange.SuspendLayout();
             tabReports.SuspendLayout();
@@ -1310,7 +1314,7 @@
             // tabSearch
             // 
             tabSearch.BackColor = Color.FromArgb(212, 208, 200);
-            tabSearch.Controls.Add(btnSearch_Search);
+            tabSearch.Controls.Add(dgvSearch);
             tabSearch.Controls.Add(groupBoxJobAndCostumer);
             tabSearch.Controls.Add(groupBoxDateRange);
             tabSearch.Location = new Point(4, 24);
@@ -1320,25 +1324,27 @@
             tabSearch.TabIndex = 3;
             tabSearch.Text = "Search";
             // 
-            // btnSearch_Search
+            // dgvSearch
             // 
-            btnSearch_Search.Location = new Point(978, 507);
-            btnSearch_Search.Name = "btnSearch_Search";
-            btnSearch_Search.Size = new Size(101, 35);
-            btnSearch_Search.TabIndex = 70;
-            btnSearch_Search.Text = "Search";
-            btnSearch_Search.UseVisualStyleBackColor = true;
+            dgvSearch.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvSearch.Location = new Point(0, 440);
+            dgvSearch.Name = "dgvSearch";
+            dgvSearch.Size = new Size(1087, 417);
+            dgvSearch.TabIndex = 70;
             // 
             // groupBoxJobAndCostumer
             // 
-            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_PostalZip);
+            groupBoxJobAndCostumer.Controls.Add(lblSearchCount);
+            groupBoxJobAndCostumer.Controls.Add(btnSearchClear);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchZip);
+            groupBoxJobAndCostumer.Controls.Add(btnSearch_Search);
             groupBoxJobAndCostumer.Controls.Add(comboBoxSearch_Show);
             groupBoxJobAndCostumer.Controls.Add(comboBoxSearch_Status);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Item);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Email);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_City);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Address);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxSearch_Name);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchItem);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchEmail);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchCity);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchAddress);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchName);
             groupBoxJobAndCostumer.Controls.Add(lblShow);
             groupBoxJobAndCostumer.Controls.Add(lblSearch_Status);
             groupBoxJobAndCostumer.Controls.Add(lblTech);
@@ -1348,11 +1354,11 @@
             groupBoxJobAndCostumer.Controls.Add(lblSearch_City);
             groupBoxJobAndCostumer.Controls.Add(lblSearch_Addresss);
             groupBoxJobAndCostumer.Controls.Add(lblName);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxCompanyName);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchCompany);
             groupBoxJobAndCostumer.Controls.Add(lblComapnyName);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxPhone);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchPhone);
             groupBoxJobAndCostumer.Controls.Add(lblPhone);
-            groupBoxJobAndCostumer.Controls.Add(txtBoxJobID);
+            groupBoxJobAndCostumer.Controls.Add(txtSearchJobId);
             groupBoxJobAndCostumer.Controls.Add(comboBoxSearch_Tech);
             groupBoxJobAndCostumer.Controls.Add(lblJobID);
             groupBoxJobAndCostumer.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
@@ -1364,18 +1370,46 @@
             groupBoxJobAndCostumer.TabStop = false;
             groupBoxJobAndCostumer.Text = "Job and Costumer";
             // 
-            // txtBoxSearch_PostalZip
+            // lblSearchCount
             // 
-            txtBoxSearch_PostalZip.Location = new Point(393, 167);
-            txtBoxSearch_PostalZip.Name = "txtBoxSearch_PostalZip";
-            txtBoxSearch_PostalZip.Size = new Size(100, 23);
-            txtBoxSearch_PostalZip.TabIndex = 88;
+            lblSearchCount.AutoSize = true;
+            lblSearchCount.Location = new Point(6, 316);
+            lblSearchCount.Name = "lblSearchCount";
+            lblSearchCount.Size = new Size(40, 15);
+            lblSearchCount.TabIndex = 71;
+            lblSearchCount.Text = "label1";
+            // 
+            // btnSearchClear
+            // 
+            btnSearchClear.Location = new Point(716, 250);
+            btnSearchClear.Name = "btnSearchClear";
+            btnSearchClear.Size = new Size(64, 35);
+            btnSearchClear.TabIndex = 71;
+            btnSearchClear.Text = "Clear";
+            btnSearchClear.UseVisualStyleBackColor = true;
+            // 
+            // txtSearchZip
+            // 
+            txtSearchZip.Location = new Point(716, 80);
+            txtSearchZip.Name = "txtSearchZip";
+            txtSearchZip.Size = new Size(100, 23);
+            txtSearchZip.TabIndex = 88;
+            // 
+            // btnSearch_Search
+            // 
+            btnSearch_Search.Location = new Point(636, 250);
+            btnSearch_Search.Name = "btnSearch_Search";
+            btnSearch_Search.Size = new Size(68, 35);
+            btnSearch_Search.TabIndex = 70;
+            btnSearch_Search.Text = "Search";
+            btnSearch_Search.UseVisualStyleBackColor = true;
+            btnSearch_Search.Click += btnSearch_Search_Click;
             // 
             // comboBoxSearch_Show
             // 
             comboBoxSearch_Show.FormattingEnabled = true;
             comboBoxSearch_Show.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
-            comboBoxSearch_Show.Location = new Point(136, 312);
+            comboBoxSearch_Show.Location = new Point(136, 247);
             comboBoxSearch_Show.Name = "comboBoxSearch_Show";
             comboBoxSearch_Show.Size = new Size(232, 23);
             comboBoxSearch_Show.TabIndex = 87;
@@ -1384,52 +1418,52 @@
             // 
             comboBoxSearch_Status.FormattingEnabled = true;
             comboBoxSearch_Status.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
-            comboBoxSearch_Status.Location = new Point(136, 283);
+            comboBoxSearch_Status.Location = new Point(136, 204);
             comboBoxSearch_Status.Name = "comboBoxSearch_Status";
             comboBoxSearch_Status.Size = new Size(232, 23);
             comboBoxSearch_Status.TabIndex = 86;
             // 
-            // txtBoxSearch_Item
+            // txtSearchItem
             // 
-            txtBoxSearch_Item.Location = new Point(136, 225);
-            txtBoxSearch_Item.Name = "txtBoxSearch_Item";
-            txtBoxSearch_Item.Size = new Size(170, 23);
-            txtBoxSearch_Item.TabIndex = 85;
+            txtSearchItem.Location = new Point(136, 115);
+            txtSearchItem.Name = "txtSearchItem";
+            txtSearchItem.Size = new Size(170, 23);
+            txtSearchItem.TabIndex = 85;
             // 
-            // txtBoxSearch_Email
+            // txtSearchEmail
             // 
-            txtBoxSearch_Email.Location = new Point(136, 196);
-            txtBoxSearch_Email.Name = "txtBoxSearch_Email";
-            txtBoxSearch_Email.Size = new Size(170, 23);
-            txtBoxSearch_Email.TabIndex = 84;
+            txtSearchEmail.Location = new Point(440, 117);
+            txtSearchEmail.Name = "txtSearchEmail";
+            txtSearchEmail.Size = new Size(170, 23);
+            txtSearchEmail.TabIndex = 84;
             // 
-            // txtBoxSearch_City
+            // txtSearchCity
             // 
-            txtBoxSearch_City.Location = new Point(136, 167);
-            txtBoxSearch_City.Name = "txtBoxSearch_City";
-            txtBoxSearch_City.Size = new Size(170, 23);
-            txtBoxSearch_City.TabIndex = 83;
+            txtSearchCity.Location = new Point(440, 88);
+            txtSearchCity.Name = "txtSearchCity";
+            txtSearchCity.Size = new Size(170, 23);
+            txtSearchCity.TabIndex = 83;
             // 
-            // txtBoxSearch_Address
+            // txtSearchAddress
             // 
-            txtBoxSearch_Address.Location = new Point(136, 138);
-            txtBoxSearch_Address.Name = "txtBoxSearch_Address";
-            txtBoxSearch_Address.Size = new Size(170, 23);
-            txtBoxSearch_Address.TabIndex = 82;
+            txtSearchAddress.Location = new Point(440, 59);
+            txtSearchAddress.Name = "txtSearchAddress";
+            txtSearchAddress.Size = new Size(170, 23);
+            txtSearchAddress.TabIndex = 82;
             // 
-            // txtBoxSearch_Name
+            // txtSearchName
             // 
-            txtBoxSearch_Name.Location = new Point(136, 109);
-            txtBoxSearch_Name.Name = "txtBoxSearch_Name";
-            txtBoxSearch_Name.Size = new Size(170, 23);
-            txtBoxSearch_Name.TabIndex = 81;
+            txtSearchName.Location = new Point(440, 30);
+            txtSearchName.Name = "txtSearchName";
+            txtSearchName.Size = new Size(170, 23);
+            txtSearchName.TabIndex = 81;
             // 
             // lblShow
             // 
             lblShow.AutoSize = true;
             lblShow.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblShow.ForeColor = SystemColors.InfoText;
-            lblShow.Location = new Point(21, 320);
+            lblShow.Location = new Point(21, 250);
             lblShow.Name = "lblShow";
             lblShow.Size = new Size(41, 15);
             lblShow.TabIndex = 80;
@@ -1440,7 +1474,7 @@
             lblSearch_Status.AutoSize = true;
             lblSearch_Status.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSearch_Status.ForeColor = SystemColors.InfoText;
-            lblSearch_Status.Location = new Point(21, 291);
+            lblSearch_Status.Location = new Point(21, 212);
             lblSearch_Status.Name = "lblSearch_Status";
             lblSearch_Status.Size = new Size(45, 15);
             lblSearch_Status.TabIndex = 79;
@@ -1451,7 +1485,7 @@
             lblTech.AutoSize = true;
             lblTech.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTech.ForeColor = SystemColors.InfoText;
-            lblTech.Location = new Point(21, 262);
+            lblTech.Location = new Point(21, 171);
             lblTech.Name = "lblTech";
             lblTech.Size = new Size(36, 15);
             lblTech.TabIndex = 78;
@@ -1462,7 +1496,7 @@
             lblItem.AutoSize = true;
             lblItem.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblItem.ForeColor = SystemColors.InfoText;
-            lblItem.Location = new Point(21, 233);
+            lblItem.Location = new Point(21, 115);
             lblItem.Name = "lblItem";
             lblItem.Size = new Size(37, 15);
             lblItem.TabIndex = 77;
@@ -1473,7 +1507,7 @@
             lblSearch_PostalZip.AutoSize = true;
             lblSearch_PostalZip.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSearch_PostalZip.ForeColor = SystemColors.InfoText;
-            lblSearch_PostalZip.Location = new Point(322, 175);
+            lblSearch_PostalZip.Location = new Point(645, 83);
             lblSearch_PostalZip.Name = "lblSearch_PostalZip";
             lblSearch_PostalZip.Size = new Size(65, 15);
             lblSearch_PostalZip.TabIndex = 76;
@@ -1484,7 +1518,7 @@
             lblSearch_Email.AutoSize = true;
             lblSearch_Email.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSearch_Email.ForeColor = SystemColors.InfoText;
-            lblSearch_Email.Location = new Point(21, 204);
+            lblSearch_Email.Location = new Point(366, 120);
             lblSearch_Email.Name = "lblSearch_Email";
             lblSearch_Email.Size = new Size(39, 15);
             lblSearch_Email.TabIndex = 75;
@@ -1495,7 +1529,7 @@
             lblSearch_City.AutoSize = true;
             lblSearch_City.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSearch_City.ForeColor = SystemColors.InfoText;
-            lblSearch_City.Location = new Point(21, 175);
+            lblSearch_City.Location = new Point(366, 91);
             lblSearch_City.Name = "lblSearch_City";
             lblSearch_City.Size = new Size(31, 15);
             lblSearch_City.TabIndex = 74;
@@ -1506,7 +1540,7 @@
             lblSearch_Addresss.AutoSize = true;
             lblSearch_Addresss.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSearch_Addresss.ForeColor = SystemColors.InfoText;
-            lblSearch_Addresss.Location = new Point(21, 146);
+            lblSearch_Addresss.Location = new Point(366, 62);
             lblSearch_Addresss.Name = "lblSearch_Addresss";
             lblSearch_Addresss.Size = new Size(54, 15);
             lblSearch_Addresss.TabIndex = 73;
@@ -1517,18 +1551,18 @@
             lblName.AutoSize = true;
             lblName.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblName.ForeColor = SystemColors.InfoText;
-            lblName.Location = new Point(21, 117);
+            lblName.Location = new Point(366, 33);
             lblName.Name = "lblName";
             lblName.Size = new Size(43, 15);
             lblName.TabIndex = 72;
             lblName.Text = "Name:";
             // 
-            // txtBoxCompanyName
+            // txtSearchCompany
             // 
-            txtBoxCompanyName.Location = new Point(136, 80);
-            txtBoxCompanyName.Name = "txtBoxCompanyName";
-            txtBoxCompanyName.Size = new Size(170, 23);
-            txtBoxCompanyName.TabIndex = 71;
+            txtSearchCompany.Location = new Point(136, 80);
+            txtSearchCompany.Name = "txtSearchCompany";
+            txtSearchCompany.Size = new Size(170, 23);
+            txtSearchCompany.TabIndex = 71;
             // 
             // lblComapnyName
             // 
@@ -1541,12 +1575,12 @@
             lblComapnyName.TabIndex = 70;
             lblComapnyName.Text = "Company Name:";
             // 
-            // txtBoxPhone
+            // txtSearchPhone
             // 
-            txtBoxPhone.Location = new Point(136, 49);
-            txtBoxPhone.Name = "txtBoxPhone";
-            txtBoxPhone.Size = new Size(170, 23);
-            txtBoxPhone.TabIndex = 69;
+            txtSearchPhone.Location = new Point(136, 49);
+            txtSearchPhone.Name = "txtSearchPhone";
+            txtSearchPhone.Size = new Size(170, 23);
+            txtSearchPhone.TabIndex = 69;
             // 
             // lblPhone
             // 
@@ -1559,18 +1593,18 @@
             lblPhone.TabIndex = 68;
             lblPhone.Text = "Phone:";
             // 
-            // txtBoxJobID
+            // txtSearchJobId
             // 
-            txtBoxJobID.Location = new Point(136, 20);
-            txtBoxJobID.Name = "txtBoxJobID";
-            txtBoxJobID.Size = new Size(100, 23);
-            txtBoxJobID.TabIndex = 67;
+            txtSearchJobId.Location = new Point(136, 20);
+            txtSearchJobId.Name = "txtSearchJobId";
+            txtSearchJobId.Size = new Size(100, 23);
+            txtSearchJobId.TabIndex = 67;
             // 
             // comboBoxSearch_Tech
             // 
             comboBoxSearch_Tech.FormattingEnabled = true;
             comboBoxSearch_Tech.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
-            comboBoxSearch_Tech.Location = new Point(136, 254);
+            comboBoxSearch_Tech.Location = new Point(136, 168);
             comboBoxSearch_Tech.Name = "comboBoxSearch_Tech";
             comboBoxSearch_Tech.Size = new Size(232, 23);
             comboBoxSearch_Tech.TabIndex = 66;
@@ -1588,9 +1622,9 @@
             // 
             // groupBoxDateRange
             // 
-            groupBoxDateRange.Controls.Add(txtBoxToDateRange);
-            groupBoxDateRange.Controls.Add(txtBoxFromDateRange);
-            groupBoxDateRange.Controls.Add(comboBoxJobDate);
+            groupBoxDateRange.Controls.Add(cboSearchDateType);
+            groupBoxDateRange.Controls.Add(dtpSearchTo);
+            groupBoxDateRange.Controls.Add(dtpSearchFrom);
             groupBoxDateRange.Controls.Add(label3);
             groupBoxDateRange.Controls.Add(label4);
             groupBoxDateRange.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
@@ -1602,36 +1636,38 @@
             groupBoxDateRange.TabStop = false;
             groupBoxDateRange.Text = "Date Range";
             // 
-            // txtBoxToDateRange
+            // cboSearchDateType
             // 
-            txtBoxToDateRange.Location = new Point(269, 25);
-            txtBoxToDateRange.Name = "txtBoxToDateRange";
-            txtBoxToDateRange.Size = new Size(170, 23);
-            txtBoxToDateRange.TabIndex = 68;
+            cboSearchDateType.FormattingEnabled = true;
+            cboSearchDateType.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
+            cboSearchDateType.Location = new Point(575, 22);
+            cboSearchDateType.Name = "cboSearchDateType";
+            cboSearchDateType.Size = new Size(129, 23);
+            cboSearchDateType.TabIndex = 89;
+            cboSearchDateType.Text = "Job Date";
             // 
-            // txtBoxFromDateRange
+            // dtpSearchTo
             // 
-            txtBoxFromDateRange.Location = new Point(66, 25);
-            txtBoxFromDateRange.Name = "txtBoxFromDateRange";
-            txtBoxFromDateRange.Size = new Size(170, 23);
-            txtBoxFromDateRange.TabIndex = 67;
+            dtpSearchTo.Location = new Point(327, 22);
+            dtpSearchTo.Name = "dtpSearchTo";
+            dtpSearchTo.Size = new Size(222, 23);
+            dtpSearchTo.TabIndex = 73;
+            dtpSearchTo.Value = new DateTime(2026, 12, 21, 22, 21, 27, 0);
             // 
-            // comboBoxJobDate
+            // dtpSearchFrom
             // 
-            comboBoxJobDate.FormattingEnabled = true;
-            comboBoxJobDate.Items.AddRange(new object[] { "7:00am", "7:30am", "8:00am", "8:30am", "9:00am", "9:30am", "10:00am", "10:30am", "11:00am", "11:30am", "12:00pm", "12:30pm", "1:00pm", "1:30pm", "2:00pm", "2:30pm", "3:00pm", "3:30pm", "4:00pm", "4:30pm", "5:00pm", "5:30pm", "6:00pm", "6:30pm", "7:00pm" });
-            comboBoxJobDate.Location = new Point(445, 25);
-            comboBoxJobDate.Name = "comboBoxJobDate";
-            comboBoxJobDate.Size = new Size(256, 23);
-            comboBoxJobDate.TabIndex = 66;
-            comboBoxJobDate.Text = "Job Date";
+            dtpSearchFrom.Location = new Point(66, 22);
+            dtpSearchFrom.Name = "dtpSearchFrom";
+            dtpSearchFrom.Size = new Size(222, 23);
+            dtpSearchFrom.TabIndex = 72;
+            dtpSearchFrom.Value = new DateTime(2026, 12, 21, 22, 21, 27, 0);
             // 
             // label3
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = SystemColors.InfoText;
-            label3.Location = new Point(244, 28);
+            label3.Location = new Point(302, 25);
             label3.Name = "label3";
             label3.Size = new Size(19, 15);
             label3.TabIndex = 54;
@@ -2188,30 +2224,30 @@
             // 
             dgvTechnicians.AllowUserToAddRows = false;
             dgvTechnicians.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle25.BackColor = Color.FromArgb(221, 221, 221);
-            dgvTechnicians.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle25;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(221, 221, 221);
+            dgvTechnicians.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             dgvTechnicians.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvTechnicians.BackgroundColor = Color.White;
             dgvTechnicians.BorderStyle = BorderStyle.None;
             dgvTechnicians.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle26.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle26.BackColor = Color.FromArgb(65, 105, 170);
-            dataGridViewCellStyle26.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle26.ForeColor = Color.White;
-            dataGridViewCellStyle26.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle26.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle26.WrapMode = DataGridViewTriState.True;
-            dgvTechnicians.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle26;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(65, 105, 170);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvTechnicians.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dgvTechnicians.ColumnHeadersHeight = 35;
             dgvTechnicians.Columns.AddRange(new DataGridViewColumn[] { colTechName, colClosedPct, colTotalJobs, colClosed, colCanceled, colAvgTicket, colTotal });
-            dataGridViewCellStyle31.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle31.BackColor = SystemColors.Window;
-            dataGridViewCellStyle31.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle31.ForeColor = SystemColors.ControlText;
-            dataGridViewCellStyle31.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle31.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle31.WrapMode = DataGridViewTriState.True;
-            dgvTechnicians.DefaultCellStyle = dataGridViewCellStyle31;
+            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle7.BackColor = SystemColors.Window;
+            dataGridViewCellStyle7.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle7.ForeColor = SystemColors.ControlText;
+            dataGridViewCellStyle7.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle7.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle7.WrapMode = DataGridViewTriState.True;
+            dgvTechnicians.DefaultCellStyle = dataGridViewCellStyle7;
             dgvTechnicians.Dock = DockStyle.Fill;
             dgvTechnicians.EnableHeadersVisualStyles = false;
             dgvTechnicians.Location = new Point(0, 100);
@@ -2243,35 +2279,35 @@
             // 
             // colClosed
             // 
-            dataGridViewCellStyle27.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle27.ForeColor = Color.Green;
-            colClosed.DefaultCellStyle = dataGridViewCellStyle27;
+            dataGridViewCellStyle3.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle3.ForeColor = Color.Green;
+            colClosed.DefaultCellStyle = dataGridViewCellStyle3;
             colClosed.HeaderText = "Closed";
             colClosed.Name = "colClosed";
             colClosed.ReadOnly = true;
             // 
             // colCanceled
             // 
-            dataGridViewCellStyle28.ForeColor = Color.FromArgb(170, 30, 30);
-            colCanceled.DefaultCellStyle = dataGridViewCellStyle28;
+            dataGridViewCellStyle4.ForeColor = Color.FromArgb(170, 30, 30);
+            colCanceled.DefaultCellStyle = dataGridViewCellStyle4;
             colCanceled.HeaderText = "Canceled";
             colCanceled.Name = "colCanceled";
             colCanceled.ReadOnly = true;
             // 
             // colAvgTicket
             // 
-            dataGridViewCellStyle29.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle29.ForeColor = Color.Green;
-            colAvgTicket.DefaultCellStyle = dataGridViewCellStyle29;
+            dataGridViewCellStyle5.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle5.ForeColor = Color.Green;
+            colAvgTicket.DefaultCellStyle = dataGridViewCellStyle5;
             colAvgTicket.HeaderText = "Avg. Ticket";
             colAvgTicket.Name = "colAvgTicket";
             colAvgTicket.ReadOnly = true;
             // 
             // colTotal
             // 
-            dataGridViewCellStyle30.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle30.ForeColor = Color.Green;
-            colTotal.DefaultCellStyle = dataGridViewCellStyle30;
+            dataGridViewCellStyle6.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle6.ForeColor = Color.Green;
+            colTotal.DefaultCellStyle = dataGridViewCellStyle6;
             colTotal.HeaderText = "Total";
             colTotal.Name = "colTotal";
             colTotal.ReadOnly = true;
@@ -2683,14 +2719,14 @@
             dataGridView2.AllowUserToAddRows = false;
             dataGridView2.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView2.BackgroundColor = Color.White;
-            dataGridViewCellStyle32.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle32.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle32.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle32.ForeColor = Color.White;
-            dataGridViewCellStyle32.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle32.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle32.WrapMode = DataGridViewTriState.True;
-            dataGridView2.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle32;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle8.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle8.ForeColor = Color.White;
+            dataGridViewCellStyle8.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.True;
+            dataGridView2.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
             dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView2.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn3, dataGridViewTextBoxColumn4 });
             dataGridView2.Dock = DockStyle.Fill;
@@ -2754,14 +2790,14 @@
             dataGridView1.AllowUserToAddRows = false;
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.BackgroundColor = Color.White;
-            dataGridViewCellStyle33.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle33.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle33.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle33.ForeColor = Color.White;
-            dataGridViewCellStyle33.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle33.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle33.WrapMode = DataGridViewTriState.True;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle33;
+            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle9.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle9.ForeColor = Color.White;
+            dataGridViewCellStyle9.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle9.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle9;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { dataGridViewTextBoxColumn1, dataGridViewTextBoxColumn2 });
             dataGridView1.Dock = DockStyle.Fill;
@@ -2825,14 +2861,14 @@
             dgvStatuses.AllowUserToAddRows = false;
             dgvStatuses.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvStatuses.BackgroundColor = Color.White;
-            dataGridViewCellStyle34.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle34.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle34.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle34.ForeColor = Color.White;
-            dataGridViewCellStyle34.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle34.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle34.WrapMode = DataGridViewTriState.True;
-            dgvStatuses.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle34;
+            dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle10.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle10.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle10.ForeColor = Color.White;
+            dataGridViewCellStyle10.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle10.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle10.WrapMode = DataGridViewTriState.True;
+            dgvStatuses.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
             dgvStatuses.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvStatuses.Columns.AddRange(new DataGridViewColumn[] { colStatus, colActions });
             dgvStatuses.Dock = DockStyle.Fill;
@@ -3100,14 +3136,14 @@
             dgvLogs.AllowUserToAddRows = false;
             dgvLogs.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvLogs.BackgroundColor = Color.White;
-            dataGridViewCellStyle35.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle35.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle35.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle35.ForeColor = Color.White;
-            dataGridViewCellStyle35.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle35.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle35.WrapMode = DataGridViewTriState.True;
-            dgvLogs.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle35;
+            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle11.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle11.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle11.ForeColor = Color.White;
+            dataGridViewCellStyle11.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle11.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.True;
+            dgvLogs.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
             dgvLogs.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvLogs.Columns.AddRange(new DataGridViewColumn[] { colDateTime, colAction, colSettings_System_Description, colPerfromedBy, colJobId, colPrevious, colNew });
             dgvLogs.Dock = DockStyle.Fill;
@@ -3305,14 +3341,14 @@
             dgvReport.AllowUserToAddRows = false;
             dgvReport.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvReport.BackgroundColor = Color.White;
-            dataGridViewCellStyle36.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle36.BackColor = Color.FromArgb(63, 106, 174);
-            dataGridViewCellStyle36.Font = new Font("Segoe UI", 9F);
-            dataGridViewCellStyle36.ForeColor = Color.White;
-            dataGridViewCellStyle36.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle36.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle36.WrapMode = DataGridViewTriState.True;
-            dgvReport.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle36;
+            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle12.BackColor = Color.FromArgb(63, 106, 174);
+            dataGridViewCellStyle12.Font = new Font("Segoe UI", 9F);
+            dataGridViewCellStyle12.ForeColor = Color.White;
+            dataGridViewCellStyle12.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle12.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.True;
+            dgvReport.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle12;
             dgvReport.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvReport.Dock = DockStyle.Fill;
             dgvReport.EnableHeadersVisualStyles = false;
@@ -3398,6 +3434,7 @@
             tabMessages.ResumeLayout(false);
             flowLayoutPanel7.ResumeLayout(false);
             tabSearch.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvSearch).EndInit();
             groupBoxJobAndCostumer.ResumeLayout(false);
             groupBoxJobAndCostumer.PerformLayout();
             groupBoxDateRange.ResumeLayout(false);
@@ -3486,18 +3523,17 @@
         private Panel pnlCalTop;
         private FlowLayoutPanel flowLayoutPanel7;
         private GroupBox groupBoxDateRange;
-        private ComboBox comboBoxJobDate;
         private Label label3;
         private Label label4;
         private GroupBox groupBoxJobAndCostumer;
         private TextBox txtBoxJobID;
         private ComboBox comboBoxSearch_Tech;
         private Label lblJobID;
-        private TextBox txtBoxToDateRange;
-        private TextBox txtBoxFromDateRange;
         private Label lblComapnyName;
+        private TextBox txtSearchPhone;
         private TextBox txtBoxPhone;
         private Label lblPhone;
+        private TextBox txtSearchJobId;
         private Label lblTech;
         private Label lblItem;
         private Label lblSearch_PostalZip;
@@ -3505,18 +3541,20 @@
         private Label lblSearch_City;
         private Label lblSearch_Addresss;
         private Label lblName;
+        private TextBox txtSearchCompany;
         private TextBox txtBoxCompanyName;
         private Label lblShow;
         private Label lblSearch_Status;
         private TextBox txtBoxSearch_Name;
         private TextBox txtBoxSearch_City;
         private TextBox txtBoxSearch_Address;
-        private TextBox txtBoxSearch_Item;
+        private TextBox txtSearchItem;
+        private TextBox txtSearchEmail;
+        private TextBox txtSearchCity;
         private TextBox txtBoxSearch_Email;
-        private TextBox txtBoxSearch_PostalZip;
+        private TextBox txtSearchZip;
         private ComboBox comboBoxSearch_Show;
         private ComboBox comboBoxSearch_Status;
-        private Button btnSearch_Search;
         private Panel pnlTechnician;
         private Label lblFrom;
         private ComboBox cboDateRange;
@@ -3732,5 +3770,14 @@
         private Label lblAddJob_Job_Company;
         private Microsoft.Web.WebView2.WinForms.WebView2 webViewMap;
         private PictureBox picWebView;
+        private DateTimePicker dtpSearchTo;
+        private DateTimePicker dtpSearchFrom;
+        private Button btnSearch_Search;
+        private ComboBox cboSearchDateType;
+        private TextBox txtSearchAddress;
+        private TextBox txtSearchName;
+        private Button btnSearchClear;
+        private DataGridView dgvSearch;
+        private Label lblSearchCount;
     }
 }
