@@ -30,6 +30,13 @@ namespace Garage_Door_Services
             InitJobTab();
             InitMessagesTab();
             InitJobsTab();
+            InitSettingsJobsTab();
+
+            if (isAdmin)
+            {
+                InitPayments();
+                InitTechReport();
+            }
 
             tabMain.SelectedIndexChanged += tabMain_SelectedIndexChanged;
 
@@ -60,7 +67,7 @@ namespace Garage_Door_Services
         private async void Form1_Load(object sender, EventArgs e)
         {
 
-           
+
 
             //map initialization
             try
@@ -154,6 +161,11 @@ namespace Garage_Door_Services
             AppServices.Users.Logout(AppServices.Me);
             AppServices.CurrentUser = null;
             Close();
+        }
+
+        private void pnlPayments_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

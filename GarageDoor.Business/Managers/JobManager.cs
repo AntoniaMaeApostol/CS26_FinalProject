@@ -147,6 +147,14 @@ namespace GarageDoor.Business.Managers
             job.SetAssignedTech(tech, actor);
             _repo.Update(job);
         }
+
+        public void DeleteJob(int actingUserId, int jobId)
+        {
+            _auth.Require(actingUserId, Authorizer.Staff);
+            Job job = _repo.GetRequired(jobId);
+            job.EnsureCanBeDeleted();
+            _repo.Delete(job);
         }
+    }
     }
 

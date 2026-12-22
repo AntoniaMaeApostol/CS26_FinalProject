@@ -16,5 +16,7 @@ namespace GarageDoor.Business.Interfaces
         void Add(Job job);
 
         void Update(Job job);
+
+        void Delete(Job job);
     }
 }

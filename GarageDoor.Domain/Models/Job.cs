@@ -289,6 +289,13 @@ namespace GarageDoor.Domain.Models
                 PaymentStatus.Pending.ToString(), PaymentStatus.Completed.ToString(), actor);
         }
 
+        // a job with money recorded on it is kept for the books: cancel it instead
+        public void EnsureCanBeDeleted()
+        {
+            if (_paymentRecords.Count > 0)
+                throw new InvalidOperationException("This job already has a payment, so it can't be deleted. Cancel it instead.");
+        }
+
         // ---------- history ----------
         public List<JobActivityLog> GetActivityHistory() =>
             _activityLogs.OrderBy(l => l.ActionDateTime).ThenBy(l => l.LogId).ToList();

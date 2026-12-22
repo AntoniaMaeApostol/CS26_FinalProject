@@ -19,16 +19,18 @@ namespace Garage_Door_Services
         public static BillingManager Billing { get; private set; } = null!;
         public static NotificationManager Notifications { get; private set; } = null!;
         public static ReportManager Reports { get; private set; } = null!;
+        public static DatabaseConnection Database { get; private set; } = null!;
 
         public static User? CurrentUser { get; set; }                       // set after login
         public static int Me => CurrentUser?.UserId ?? throw new InvalidOperationException("Nobody is signed in.");
 
         public static void Initialize(DatabaseConnection database)
         {
+            Database = database;
             Session = new DbSession(database);                              // loads everything from MySQL
             var userRepo = new UserMySQLContext(Session);
             var customerRepo = new CustomerMySQLContext(Session);
-            var jobRepo = new JobMySQLContext(Session);
+            var jobRepo = new JobMySQLContext(Session, database);
             var auth = new Authorizer(userRepo);
 
             Users = new UserManager(userRepo, new Pbkdf2PasswordHasher());
