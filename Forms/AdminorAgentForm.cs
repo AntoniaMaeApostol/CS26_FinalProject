@@ -157,7 +157,9 @@ namespace Garage_Door_Services
             Close();
         }
 
+        private void tlpTechnicians_Paint(object sender, PaintEventArgs e)
+        {
 
-       
+        }
     }
 }

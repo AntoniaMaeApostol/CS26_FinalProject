@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using GarageDoor.Domain.Enums;
 
-namespace Garage_Door_Services 
+namespace Garage_Door_Services
 {
     public partial class AdminorAgentForm
     {
@@ -32,21 +32,41 @@ namespace Garage_Door_Services
                 tlpTechnicians.RowStyles.Clear();
                 tlpTechnicians.ColumnStyles.Clear();
 
+                // Table settings
+                tlpTechnicians.AutoSize = false;
+                tlpTechnicians.GrowStyle = TableLayoutPanelGrowStyle.FixedSize;
+                tlpTechnicians.Dock = DockStyle.Top;
+                tlpTechnicians.Anchor = AnchorStyles.Top |
+                                        AnchorStyles.Left |
+                                        AnchorStyles.Right;
+
                 tlpTechnicians.ColumnCount = 5;
                 tlpTechnicians.RowCount = technicians.Count + 1;
 
-                tlpTechnicians.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
-                tlpTechnicians.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 20F));
-                tlpTechnicians.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 18F));
-                tlpTechnicians.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
-                tlpTechnicians.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 12F));
+                // Fixed row height: 40 pixels
+                const int rowHeight = 40;
 
-                for (int row = 0; row <= technicians.Count; row++)
+                tlpTechnicians.Height = (technicians.Count + 1) * rowHeight;
+
+                // Column widths
+                float[] columnWidths = { 25F, 20F, 18F, 25F, 12F };
+
+                foreach (float width in columnWidths)
                 {
-                    tlpTechnicians.RowStyles.Add(
-                        new RowStyle(SizeType.Absolute, 40F));
+                    tlpTechnicians.ColumnStyles.Add(
+                        new ColumnStyle(SizeType.Percent, width)
+                    );
                 }
 
+                // Make ALL rows the same height
+                for (int row = 0; row < tlpTechnicians.RowCount; row++)
+                {
+                    tlpTechnicians.RowStyles.Add(
+                        new RowStyle(SizeType.Absolute, rowHeight)
+                    );
+                }
+
+                // Headers
                 string[] headers =
                 {
             "Technician",
@@ -65,6 +85,7 @@ namespace Garage_Door_Services
                     );
                 }
 
+                // Technician records
                 int rowIndex = 1;
 
                 foreach (var tech in technicians)
@@ -96,11 +117,12 @@ namespace Garage_Door_Services
                         ForeColor = Color.White,
                         FlatStyle = FlatStyle.Flat,
                         Cursor = Cursors.Hand,
-                        Tag = tech.UserId
+                        Tag = tech.UserId,
+                        Anchor = AnchorStyles.None,
+                        Margin = new Padding(2)
                     };
 
                     btnRemove.FlatAppearance.BorderSize = 0;
-
                     btnRemove.Click += BtnRemoveTechnician_Click;
 
                     tlpTechnicians.Controls.Add(
@@ -124,7 +146,8 @@ namespace Garage_Door_Services
                 return;
 
             DialogResult result = MessageBox.Show(
-                "Are you sure you want to remove this technician?",
+                "Are you sure you want to remove this technician?\n\n" +
+                "Their account will be deactivated, but their records will be preserved.",
                 "Confirm Removal",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Warning
@@ -133,16 +156,35 @@ namespace Garage_Door_Services
             if (result != DialogResult.Yes)
                 return;
 
-            // Removal logic will go here after connecting it
-            // to your existing UserManager and repository.
+            try
+            {
+                // Call your existing UserManager method
+                AppServices.Users.DeactivateUser(
+                    AppServices.Me,
+                    technicianId
+                );
 
-            MessageBox.Show(
-                "The removal method has not been connected yet.",
-                "Notice",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Information
-            );
+                MessageBox.Show(
+                    "Technician successfully removed.",
+                    "Success",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+
+                // Refresh technician table
+                LoadTechnicians();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Unable to remove technician.\n\n" + ex.Message,
+                    "Removal Error",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+
+            }
+
         }
-
     }
 }
