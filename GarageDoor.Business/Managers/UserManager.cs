@@ -47,7 +47,10 @@ namespace GarageDoor.Business.Managers
         public IReadOnlyList<User> GetUsersByRole(int actingAdminId, Role role)
         {
             RequireAdmin(actingAdminId);
-            return _repo.GetByRole(role);
+
+            return _repo.GetByRole(role)
+                .Where(user => user.AccountStatus == AccountStatus.Active)
+                .ToList();
         }
 
         public void ActivateUser(int actingAdminId, int userId)

@@ -1,6 +1,8 @@
-﻿using System;
+﻿using MySqlConnector;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Configuration;
 using System.Data;
 using System.Drawing;
 using System.Text;
@@ -13,6 +15,8 @@ namespace Garage_Door_Services.Forms
         public TechnicianForm()
         {
             InitializeComponent();
+
         }
+
     }
 }

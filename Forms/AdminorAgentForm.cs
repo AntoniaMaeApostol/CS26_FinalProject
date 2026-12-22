@@ -163,12 +163,14 @@ namespace Garage_Door_Services
             Close();
         }
 
+        private void tlpTechnicians_Paint(object sender, PaintEventArgs e)
+        {
         private void pnlPayments_Paint(object sender, PaintEventArgs e)
         {
 
         }
 
 
-       
+        }
     }
 }
