@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Add Job Tabs\AdminForm.AddressSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.AddJobTab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.AdminTabs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.Helpers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.JobButtons.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.JobOperation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.Messages.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.Technicians.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add Job Tabs\AdminorAgentForm.Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddCompanyForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddItemForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddTechnicianForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AddUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminorAgentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\TechnicianForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Job tabs\AdminorAgentForm.CalendarTab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Job tabs\AdminorAgentForm.JobList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SearchTab\AdminorAgentForm.Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SearchTab\AdminorAgentForm.SearchSetUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControl\ActivityCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControl\CompanyRow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControl\TechnicianRow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControl\UserRow.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
